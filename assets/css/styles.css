@@ -693,7 +693,7 @@ img {
 }
 
 .featured__card:hover .featured__img{
-  transform: translateX(-.25rem);
+  transform: translateX(-.7rem);
 }
 /* Active link featured */
 .active-featured{
