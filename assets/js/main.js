@@ -118,12 +118,14 @@ const sr = ScrollReveal({
     //reset true
 })
 
+sr.reveal(`.nav__menu`, {delay: 1000, origin: 'top'})
 sr.reveal(`.home__title, .popular__container, .features__img, .featured__filters`)
-sr.reveal(`.home__subtitle`, {delay: 500})
-sr.reveal(`.home__elec`, {delay: 600})
-sr.reveal(`.home__img`, {delay: 800})
-sr.reveal(`.home__car-data`, {delay: 900, interval: 100, origin: 'bottom'})
+sr.reveal(`.home__subtitle`, {delay: 1000})
+sr.reveal(`.home__elec`, {delay: 1500})
+sr.reveal(`.home__img`, {delay: 1000, origin: 'bottom'})
+sr.reveal(`.home__car-data`, {delay: 1000, interval: 500, origin: 'bottom'})
 sr.reveal(`.home__button`, {delay: 900, origin: 'bottom'})
+sr.reveal(`.section__title`, {delay: 900, origin: 'left'})
 sr.reveal(`.about__group, .offer__data`, {origin: 'left'})
 sr.reveal(`.about__data, .offer__img`, {origin: 'right'})
 sr.reveal(`.features__map`, {delay: 600, origin: 'bottom'})
