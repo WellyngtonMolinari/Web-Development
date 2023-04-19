@@ -85,49 +85,50 @@ const SearchModal = ({
 }
 
 const SearchItem = ({ price, name, imgSrc, handler }) => {
-  <TouchableOpacity onPress={handler}>
-    <View
-      style={{
-        padding: 20,
-        borderRadius: 10,
-        backgroundColor: colors.color2,
-        elevation: 5,
-        width: "100%",
-        alignItems: "center",
-        justifyContent: "flex-end",
-        flexDirection: "row",
-        marginVertical: 30,
-      }}
-    >
-      <Image
-        source={{
-          uri: imgSrc,
-        }}
+  return (
+    <TouchableOpacity onPress={handler}>
+      <View
         style={{
-          width: 80,
-          height: 80,
-          position: "absolute",
-          resizeMode: "contain",
-          top: -15,
-          left: 10,
-          borderTopLeftRadius: 20,
-          borderBottomRightRadius: 20,
+          padding: 20,
+          borderRadius: 10,
+          backgroundColor: colors.color2,
+          elevation: 5,
+          width: "100%",
+          alignItems: "center",
+          justifyContent: "flex-end",
+          flexDirection: "row",
+          marginVertical: 30,
         }}
-      />
-
-      <View style={{ width: "80%", paddingHorizontal: 30 }}>
-        <Text numberOfLines={1}>{name}</Text>
-        <Headline
-          numberOfLines={1}
-          style={{
-            fontWeight: "900",
+      >
+        <Image
+          source={{
+            uri: imgSrc,
           }}
-        >
-          R${price}
-        </Headline>
-      </View>
-    </View>
-  </TouchableOpacity>
-}
+          style={{
+            width: 80,
+            height: 80,
+            position: "absolute",
+            resizeMode: "contain",
+            top: -15,
+            left: 10,
+            borderTopLeftRadius: 20,
+            borderBottomRightRadius: 20,
+          }}
+        />
 
+        <View style={{ width: "80%", paddingHorizontal: 30 }}>
+          <Text numberOfLines={1}>{name}</Text>
+          <Headline
+            numberOfLines={1}
+            style={{
+              fontWeight: "900",
+            }}
+          >
+            R${price}
+          </Headline>
+        </View>
+      </View>
+    </TouchableOpacity>
+  )
+}
 export default SearchModal
