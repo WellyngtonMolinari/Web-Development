@@ -131,7 +131,7 @@ const Home = () => {
               >
                 <Text
                   style={{
-                    fontSize: 12,
+                    fontSize: 14,
                     color: category === item._id ? colors.color2 : "gray",
                   }}
                 >

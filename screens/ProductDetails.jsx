@@ -18,6 +18,7 @@ const ProductDetails = ({ route: { params } }) => {
 
       { /*Carousel */}
        
+       
     </View>
   )
 }
