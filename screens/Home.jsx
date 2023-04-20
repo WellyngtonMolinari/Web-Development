@@ -4,6 +4,8 @@ import { defaultStyle, colors } from "../styles/styles"
 import Header from "../components/Header"
 import { Avatar, Button } from "react-native-paper"
 import SearchModal from "../components/SearchModal"
+import ProductCard from "../components/ProductCard"
+import { useNavigation } from "@react-navigation/native"
 
 const categories = [
   { category: "Nice", _id: "dasdae3" },
@@ -12,15 +14,26 @@ const categories = [
   { category: "Nice4", _id: "dasdassdasdae3" },
   { category: "Nice5", _id: "dasdasdasdae3" },
   { category: "Nice6", _id: "dasdsasasdasdae3" },
-  { category: "Nice7", _id: "dasdasasdasdae3" },
-  { category: "Nice8", _id: "dasddasdae3" },
 ]
 
 const products = [
   {
     price: 3231,
+    stock: 23,
     name: "Sample",
     _id: "dasdasdasdasd",
+    images: [
+      {
+        url: "https://static.vecteezy.com/system/resources/previews/000/553/995/original/cartoon-hand-making-positive-thumbs-up-gesture-vector.jpg",
+      },
+    ],
+  },
+
+  {
+    price: 3231,
+    stock: 23,
+    name: "Macbook",
+    _id: "dasdcxxsd",
     images: [
       {
         url: "https://static.vecteezy.com/system/resources/previews/000/553/995/original/cartoon-hand-making-positive-thumbs-up-gesture-vector.jpg",
@@ -34,8 +47,14 @@ const Home = () => {
   const [activeSearch, setActiveSearch] = useState(false)
   const [searchQuery, setSearchQuery] = useState("")
 
+  const navigate = useNavigation()
+
   const categoryButtonHandler = (id) => {
     setCategory(id)
+  }
+
+  const addToCardHandler = (id) => {
+    console.log("Add to card", id)
   }
 
   return (
@@ -123,6 +142,24 @@ const Home = () => {
         </View>
 
         {/* Products */}
+
+        <View style={{ flex: 1 }}>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+            {products.map((item, index) => (
+              <ProductCard
+                stock={item.stock}
+                name={item.name}
+                price={item.price}
+                image={item.images[0].url}
+                addToCardHandler={addToCardHandler}
+                id={item._id}
+                key={item._id}
+                i={index}
+                navigate={navigate}
+              />
+            ))}
+          </ScrollView>
+        </View>
       </View>
     </>
   )
