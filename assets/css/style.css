@@ -33,7 +33,7 @@ h6 {
   bottom: 0;
   z-index: 9999;
   overflow: hidden;
-  background: #37517e;
+  background: rgba(246, 107, 174, 0.9);
 }
 
 #preloader:before {
@@ -41,7 +41,7 @@ h6 {
   position: fixed;
   top: calc(50% - 30px);
   left: calc(50% - 30px);
-  border: 6px solid #37517e;
+  border: 6px solid rgba(255, 192, 222, 0.9);
   border-top-color: #fff;
   border-bottom-color: #fff;
   border-radius: 50%;
@@ -1628,7 +1628,7 @@ section {
 --------------------------------------------------------------*/
 #footer {
   font-size: 14px;
-  background: rgba(246, 107, 174, 0.9);;
+  background: rgba(246, 107, 174, 0.9);
 }
 
 .italic-placeholder::placeholder {
