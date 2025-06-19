@@ -4,7 +4,7 @@
 
 ---
 
-**Autor:** Manus AI  
+**Autor:** Welly  
 **Data:** 17 de Junho de 2025  
 **Versão:** 2.0 (com integração Hugging Face)
 

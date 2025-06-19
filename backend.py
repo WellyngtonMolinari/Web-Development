@@ -39,14 +39,12 @@ def segment_blouse_hf(image_array):
 
     blouse_mask = np.zeros(pred_seg.shape, dtype=np.uint8)
 
-    # Foco apenas em Upper Clothes (classe 4) para reduzir erro de pegar rosto/cabelo
-    blouse_mask[(pred_seg == 4)] = 255
+    # Usar apenas a classe "Upper-clothes" (ID 4) para a blusa/casaco
+    blouse_mask[pred_seg == 4] = 255
 
-    # Pós-processamento da máscara para suavizar as bordas e reduzir falhas
-    kernel = np.ones((5, 5), np.uint8)
-    blouse_mask = cv2.morphologyEx(blouse_mask, cv2.MORPH_CLOSE, kernel)
-    blouse_mask = cv2.GaussianBlur(blouse_mask, (5, 5), 0)
-    _, blouse_mask = cv2.threshold(blouse_mask, 127, 255, cv2.THRESH_BINARY)
+    # Aplicar dilatação para capturar mais pixels da blusa e cobrir bordas
+    kernel = np.ones((5, 5), np.uint8) # Kernel 5x5 para dilatação
+    blouse_mask = cv2.dilate(blouse_mask, kernel, iterations=1)
 
     return blouse_mask
 
@@ -69,30 +67,31 @@ def get_dominant_color(image_array, mask):
     return hex_color
 
 def change_blouse_color_improved(image_array, mask, new_color_hex):
-    """Altera a cor da blusa com preservação de detalhes."""
+    """Altera a cor da blusa com preservação de detalhes usando espaço de cor LAB."""
     # Converter HEX para BGR
     hex_color = new_color_hex.lstrip("#")
     r, g, b = tuple(int(hex_color[i:i+2], 16) for i in (0, 2, 4))
     new_color_bgr = [b, g, r]
     
-    # Converter para HSV
-    new_color_hsv = cv2.cvtColor(np.uint8([[new_color_bgr]]), cv2.COLOR_BGR2HSV)[0][0]
-    new_hue = new_color_hsv[0]
-    
-    # Converter imagem para HSV
-    hsv_img = cv2.cvtColor(image_array, cv2.COLOR_BGR2HSV)
-    hsv_blouse_changed = np.copy(hsv_img)
-    
-    # Aplicar nova tonalidade apenas na área da blusa
-    mask_bool = mask == 255
-    hsv_blouse_changed[mask_bool, 0] = new_hue
+    # Converter imagem original para LAB
+    lab_img = cv2.cvtColor(image_array, cv2.COLOR_BGR2LAB)
+    l_channel, a_channel, b_channel = cv2.split(lab_img)
 
-    # Blend na saturação e valor para manter detalhes
-    hsv_blouse_changed[mask_bool, 1] = np.uint8(hsv_blouse_changed[mask_bool, 1] * 0.3 + new_color_hsv[1] * 0.7)
-    hsv_blouse_changed[mask_bool, 2] = np.uint8(hsv_blouse_changed[mask_bool, 2] * 0.3 + new_color_hsv[2] * 0.7)
+    # Converter a nova cor para LAB
+    new_color_lab = cv2.cvtColor(np.uint8([[new_color_bgr]]), cv2.COLOR_BGR2LAB)[0][0]
+    new_a = new_color_lab[1]
+    new_b = new_color_lab[2]
+    
+    # Criar uma nova imagem LAB para a blusa alterada
+    lab_blouse_changed = np.copy(lab_img)
+
+    # Alterar os canais 'a' e 'b' (cor) na área da blusa
+    mask_bool = mask == 255
+    lab_blouse_changed[mask_bool, 1] = new_a
+    lab_blouse_changed[mask_bool, 2] = new_b
 
     # Converter de volta para BGR
-    recolored_img = cv2.cvtColor(hsv_blouse_changed, cv2.COLOR_HSV2BGR)
+    recolored_img = cv2.cvtColor(lab_blouse_changed, cv2.COLOR_LAB2BGR)
     
     # Combinar com a imagem original usando a máscara
     output_img = np.where(mask[:, :, np.newaxis] == 255, recolored_img, image_array)
@@ -157,4 +156,7 @@ def health():
     return jsonify({'status': 'ok'})
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    try:
+        app.run(host='0.0.0.0', port=5000, debug=True)
+    except Exception as e:
+        print(f"Erro ao iniciar o servidor Flask: {e}")
