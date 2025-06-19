@@ -37,20 +37,21 @@ def segment_blouse_hf(image_array):
 
     pred_seg = upsampled_logits.argmax(dim=1)[0]
 
-    # Baseado no debug, usar classe 6 (dress) e classe 4 (upper-clothes alternativo)
-    # Também incluir classe 11 que pode ser parte da roupa
     blouse_mask = np.zeros(pred_seg.shape, dtype=np.uint8)
-    
-    # Combinar múltiplas classes que podem representar roupas superiores
-    # Classe 4: pode ser upper-clothes em algumas variações do modelo
-    # Classe 6: dress (que inclui blusas)
-    # Classe 11: pode ser parte da roupa (scarf/upper garment)
-    blouse_mask[(pred_seg == 4) | (pred_seg == 6) | (pred_seg == 11)] = 255
+
+    # Foco apenas em Upper Clothes (classe 4) para reduzir erro de pegar rosto/cabelo
+    blouse_mask[(pred_seg == 4)] = 255
+
+    # Pós-processamento da máscara para suavizar as bordas e reduzir falhas
+    kernel = np.ones((5, 5), np.uint8)
+    blouse_mask = cv2.morphologyEx(blouse_mask, cv2.MORPH_CLOSE, kernel)
+    blouse_mask = cv2.GaussianBlur(blouse_mask, (5, 5), 0)
+    _, blouse_mask = cv2.threshold(blouse_mask, 127, 255, cv2.THRESH_BINARY)
 
     return blouse_mask
 
 def get_dominant_color(image_array, mask):
-    """Detecta a cor dominante da blusa segmentada"""
+    """Detecta a cor dominante da blusa segmentada."""
     hsv_img = cv2.cvtColor(image_array, cv2.COLOR_BGR2HSV)
     non_black_pixels = hsv_img[mask == 255]
     
@@ -61,15 +62,15 @@ def get_dominant_color(image_array, mask):
     dominant_hsv = np.uint8([[avg_hsv]])
     dominant_bgr = cv2.cvtColor(dominant_hsv, cv2.COLOR_HSV2BGR)
     
-    # Converter BGR para hex
+    # Converter BGR para HEX
     b, g, r = dominant_bgr[0][0]
     hex_color = f"#{r:02x}{g:02x}{b:02x}"
     
     return hex_color
 
 def change_blouse_color_improved(image_array, mask, new_color_hex):
-    """Altera a cor da blusa com preservação de detalhes"""
-    # Converter hex para BGR
+    """Altera a cor da blusa com preservação de detalhes."""
+    # Converter HEX para BGR
     hex_color = new_color_hex.lstrip("#")
     r, g, b = tuple(int(hex_color[i:i+2], 16) for i in (0, 2, 4))
     new_color_bgr = [b, g, r]
@@ -82,14 +83,11 @@ def change_blouse_color_improved(image_array, mask, new_color_hex):
     hsv_img = cv2.cvtColor(image_array, cv2.COLOR_BGR2HSV)
     hsv_blouse_changed = np.copy(hsv_img)
     
-    # Alterar matiz na área da blusa
+    # Aplicar nova tonalidade apenas na área da blusa
     mask_bool = mask == 255
     hsv_blouse_changed[mask_bool, 0] = new_hue
-    
-    # Ajustar saturação e valor para a nova cor, mas com um blend para preservar detalhes
-    # Isso é um ajuste fino e pode precisar de mais experimentação
-    # Para cores escuras originais, precisamos aumentar S e V para a nova cor ser visível
-    # Vamos tentar um blend simples: 70% da nova cor S/V e 30% do original
+
+    # Blend na saturação e valor para manter detalhes
     hsv_blouse_changed[mask_bool, 1] = np.uint8(hsv_blouse_changed[mask_bool, 1] * 0.3 + new_color_hsv[1] * 0.7)
     hsv_blouse_changed[mask_bool, 2] = np.uint8(hsv_blouse_changed[mask_bool, 2] * 0.3 + new_color_hsv[2] * 0.7)
 
@@ -97,12 +95,12 @@ def change_blouse_color_improved(image_array, mask, new_color_hex):
     recolored_img = cv2.cvtColor(hsv_blouse_changed, cv2.COLOR_HSV2BGR)
     
     # Combinar com a imagem original usando a máscara
-    output_img = np.where(mask[:,:,np.newaxis] == 255, recolored_img, image_array)
+    output_img = np.where(mask[:, :, np.newaxis] == 255, recolored_img, image_array)
     
     return output_img
 
 def base64_to_image(base64_string):
-    """Converte string base64 para array de imagem"""
+    """Converte string base64 para array de imagem."""
     if "," in base64_string:
         base64_string = base64_string.split(",")[1]
     
@@ -113,7 +111,7 @@ def base64_to_image(base64_string):
     return image_array
 
 def image_to_base64(image_array):
-    """Converte array de imagem para string base64"""
+    """Converte array de imagem para string base64."""
     image_rgb = cv2.cvtColor(image_array, cv2.COLOR_BGR2RGB)
     pil_image = Image.fromarray(image_rgb)
     
@@ -133,7 +131,7 @@ def process_image():
         
         image_array = base64_to_image(image_base64)
         
-        # Usar o modelo Hugging Face para segmentação
+        # Segmentação com IA
         mask = segment_blouse_hf(image_array)
         
         dominant_color = get_dominant_color(image_array, mask)
@@ -160,4 +158,3 @@ def health():
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True)
-
