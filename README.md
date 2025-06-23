@@ -178,5 +178,5 @@ Para suporte e dúvidas:
 
 ---
 
-**Desenvolvido por Manus AI - 2025**
+**Desenvolvido por Wellyngton Molinari - 2025**
 
