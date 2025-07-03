@@ -127,18 +127,18 @@ def image_to_base64(image_array):
     pil_image = Image.fromarray(image_rgb)
     
     buffer = io.BytesIO()
-    pil_image.save(buffer, format=\'PNG\')
+    pil_image.save(buffer, format='PNG')
     buffer.seek(0)
     
-    image_base64 = base64.b64encode(buffer.getvalue()).decode(\'utf-8\')
+    image_base64 = base64.b64encode(buffer.getvalue()).decode('utf-8')
     return f"data:image/png;base64,{image_base64}"
 
-@app.route(\'/process-image\', methods=[\'POST\'])
+@app.route('/process-image', methods=['POST'])
 def process_image():
     try:
         data = request.json
-        image_base64 = data[\'image\']
-        new_color = data[\'color\']
+        image_base64 = data['image']
+        new_color = data['color']
         
         original_image_array = base64_to_image(image_base64)
         
@@ -167,20 +167,20 @@ def process_image():
         result_base64 = image_to_base64(final_processed_image)
         
         return jsonify({
-            \'success\': True,
-            \'processed_image\': result_base64,
-            \'dominant_color\': dominant_color
+            'success': True,
+            'processed_image': result_base64,
+            'dominant_color': dominant_color
         })
         
     except Exception as e:
         return jsonify({
-            \'success\': False,
-            \'error\': str(e)
+            'success': False,
+            'error': str(e)
         }), 500
 
-@app.route(\'/health\', methods=[\'GET\'])
+@app.route('/health', methods=['GET'])
 def health():
-    return jsonify({\'status\': \'ok\'})
+    return jsonify({'status': 'ok'})
 
 if __name__ == '__main__':
     try:
