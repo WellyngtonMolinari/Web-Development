@@ -1,12 +1,20 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Tic-tac-toe</title>
-    </head>
-    <body>
-    
-    </body>
-</html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101827"><title>Jogo da Velha</title>
+<style>
+:root{color-scheme:dark;--bg:#101827;--line:#34445d;--text:#f5f7fb;--muted:#aab7ca;--accent:#79d7c5;--x:#8bc5ff;--o:#ffc978}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at top,#253b57,var(--bg) 60%);font:16px system-ui,sans-serif;color:var(--text)}main{width:min(100%,430px);padding:28px;border:1px solid var(--line);border-radius:24px;background:#192538ee;box-shadow:0 24px 70px #0006}.eyebrow{color:var(--accent);font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}h1{margin:8px 0;font-size:clamp(2rem,8vw,3rem)}p{color:var(--muted);margin:0 0 22px}.status{min-height:54px;display:flex;align-items:center;justify-content:center;margin:18px 0;padding:12px;border-radius:14px;background:#101827;color:var(--accent);font-weight:700;text-align:center}.board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.cell{aspect-ratio:1;border:1px solid var(--line);border-radius:16px;background:#24354b;color:var(--text);font-size:clamp(2.5rem,13vw,4rem);font-weight:800;cursor:pointer;transition:.15s}.cell:hover:enabled{transform:translateY(-2px);background:#304762}.cell:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.cell:disabled{cursor:default}.cell.x{color:var(--x)}.cell.o{color:var(--o)}.actions{display:flex;gap:10px;margin-top:18px}.actions button{flex:1;padding:13px;border:0;border-radius:12px;background:var(--accent);color:#10212a;font-weight:800;cursor:pointer}.actions .secondary{background:#30445d;color:var(--text)}.score{display:flex;justify-content:space-between;gap:12px;margin-top:18px;color:var(--muted);font-size:.9rem}.score strong{color:var(--text)}
+</style></head><body><main><div class="eyebrow">Mini game · 2 jogadores</div><h1>Jogo da Velha</h1><p>Uma partida rápida, no mesmo dispositivo. Quem consegue alinhar três símbolos?</p><div class="status" id="status" role="status" aria-live="polite">Vez de X</div><div class="board" id="board" aria-label="Tabuleiro do jogo">
+<button class="cell" type="button" data-index="0" aria-label="Casa 1"></button>
+    <button class="cell" type="button" data-index="1" aria-label="Casa 2"></button>
+    <button class="cell" type="button" data-index="2" aria-label="Casa 3"></button>
+    <button class="cell" type="button" data-index="3" aria-label="Casa 4"></button>
+    <button class="cell" type="button" data-index="4" aria-label="Casa 5"></button>
+    <button class="cell" type="button" data-index="5" aria-label="Casa 6"></button>
+    <button class="cell" type="button" data-index="6" aria-label="Casa 7"></button>
+    <button class="cell" type="button" data-index="7" aria-label="Casa 8"></button>
+    <button class="cell" type="button" data-index="8" aria-label="Casa 9"></button>
+</div><div class="actions"><button id="restart" type="button">Nova rodada</button><button id="reset" class="secondary" type="button">Zerar placar</button></div><div class="score"><span>X: <strong id="scoreX">0</strong></span><span>Empates: <strong id="draws">0</strong></span><span>O: <strong id="scoreO">0</strong></span></div></main>
+<script>
+(function(){var cells=[].slice.call(document.querySelectorAll(".cell")),status=document.getElementById("status"),score={X:0,O:0,draw:0},board=Array(9).fill(""),turn="X",finished=false,wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];function render(){cells.forEach(function(c,i){c.textContent=board[i];c.className="cell"+(board[i]?" "+board[i].toLowerCase():"");c.disabled=finished||!!board[i];c.setAttribute("aria-label","Casa "+(i+1)+(board[i]?", "+board[i]:" vazia"));});document.getElementById("scoreX").textContent=score.X;document.getElementById("scoreO").textContent=score.O;document.getElementById("draws").textContent=score.draw;}function play(i){if(finished||board[i])return;board[i]=turn;var won=wins.some(function(line){return line.every(function(n){return board[n]===turn;});});if(won){finished=true;score[turn]++;status.textContent=turn+" venceu! 🎉";}else if(board.every(Boolean)){finished=true;score.draw++;status.textContent="Deu velha! 🤝";}else{turn=turn==="X"?"O":"X";status.textContent="Vez de "+turn;}render();}function next(){board=Array(9).fill("");turn="X";finished=false;status.textContent="Vez de X";render();}cells.forEach(function(c){c.addEventListener("click",function(){play(Number(c.dataset.index));});});document.getElementById("restart").addEventListener("click",next);document.getElementById("reset").addEventListener("click",function(){score.X=0;score.O=0;score.draw=0;next();});render();})();
+</script></body></html>
