@@ -42,9 +42,9 @@
 | [JavaScript](./projects/JavaScript/) | subpastas `confetes` e `contdown` | Inventariar cada exercício e seus arquivos de entrada. |
 | [MiniProjects](./projects/MiniProjects/) | contém cópias/subpastas de quatro projetos | Comparar com projetos de mesmo nome na raiz e evitar duplicação. |
 | [Templates-HTML](./projects/Templates-HTML/) | temas Backend e Frontend | Inspecionar cada tema e suas dependências. |
-| [Tic-tac-toe](./projects/Tic-tac-toe/) | `index.html` muito pequeno, sem conteúdo de jogo visível | Verificar se está incompleto ou se arquivos faltam. |
-| [Delivery-Driver](./projects/Delivery-Driver/) | estrutura Unity: Assets, Packages e ProjectSettings | Reclassificar para Unity-Games ou manter referência cruzada. |
-| [Project1](./projects/Project1/) | estrutura Unity: Assets, Packages e ProjectSettings | Reclassificar para Unity-Games ou manter referência cruzada. |
+| [Tic-tac-toe](./projects/Tic-tac-toe/) | Jogo da velha reconstruído em HTML, CSS e JavaScript | Candidato a GitHub Pages; validar no navegador antes de publicar. |
+| [Delivery-Driver](./projects/Delivery-Driver/) | Projeto Unity; cópia preservada neste repositório e consolidada em Unity-Games | Abrir pela versão consolidada em [Unity-Games](https://github.com/WellyngtonMolinari/Unity-Games). |
+| [Project1](./projects/Project1/) | Projeto Unity; cópia preservada neste repositório e consolidada em Unity-Games | Abrir pela versão consolidada em [Unity-Games](https://github.com/WellyngtonMolinari/Unity-Games). |
 | [mern-fullstack](./projects/mern-fullstack/) | somente `.gitattributes` visível na raiz | Inspecionar histórico/árvore e confirmar se conteúdo foi migrado. |
 | [react-native-app](./projects/react-native-app/) | somente README.MD visível na raiz | Inspecionar README e confirmar se o código foi migrado. |
 
@@ -64,37 +64,30 @@
 - Nenhum projeto foi alterado ou publicado por este inventário.
 
 
-## Achados confirmados na segunda inspeção
 
-### Cópias repetidas em `MiniProjects/`
+## Decisões e estado da organização
 
-A comparação dos hashes Git dos arquivos confirma que estes quatro diretórios dentro de `MiniProjects/` repetem os projetos já presentes na raiz de `projects/`:
+### MiniProjects
+- As quatro cópias repetidas identificadas em `MiniProjects/` foram mantidas como arquivo histórico.
+- Nenhuma dessas pastas foi apagada.
 
-- `grocery-shopping-list-app`
-- `memento`
-- `react-tic-tac-toe`
-- `react-todo-list`
-
-Os arquivos de código e recursos comparados têm os mesmos hashes. **Decisão tomada: manter as cópias de `MiniProjects/` como arquivo histórico.** Nenhuma dessas pastas será apagada.
-
-### Projetos com estrutura Unity
-
-`Delivery-Driver` e `Project1` contêm a estrutura típica de projetos Unity (`Assets/`, `Packages/` e `ProjectSettings/`). **Decisão tomada: transferir ambos para `Unity-Games`.** Foi preparado um script que copia primeiro os dois projetos para o destino, verifica a cópia e só então pede autorização separada para removê-los da origem. A transferência ainda depende da execução desse script no computador local.
+### Delivery-Driver e Project1
+- Ambos foram copiados para `Unity-Games/projects/` e tiveram a cópia verificada.
+- As cópias originais em `Web-Development/projects/` foram mantidas, conforme decisão de preservação.
+- A listagem neste repositório representa as cópias de referência; a versão consolidada para jogos está em [Unity-Games](https://github.com/WellyngtonMolinari/Unity-Games).
 
 ### Tic-tac-toe
+- O arquivo `projects/Tic-tac-toe/index.html` foi reconstruído como jogo da velha funcional para dois jogadores, com placar, detecção de vitória/empate, nova rodada e reinício do placar.
+- A demonstração pública ainda depende de validação e configuração de hospedagem.
 
-O `index.html` foi reconstruído como jogo da velha funcional para dois jogadores, com placar, detecção de vitória/empate, nova rodada e reinício do placar. [Abrir o código do jogo](./projects/Tic-tac-toe/index.html). A demonstração publicada ainda depende da ativação e validação do GitHub Pages.
+## Próximas ações
+1. Inspecionar as candidatas estáticas e validar todos os recursos referenciados.
+2. Corrigir projetos incompletos e identificar duplicatas adicionais.
+3. Preparar uma página índice visual com links para os projetos aprovados.
+4. Configurar demonstrações apenas depois de validar que cada projeto funciona.
 
-### Próxima decisão de organização
-
-Antes de mover ou excluir qualquer pasta, definir se:
-- as cópias de `MiniProjects/` serão mantidas como arquivo histórico ou removidas após confirmação;
-- `Delivery-Driver` e `Project1` serão movidos para `Unity-Games` ou apenas referenciados no catálogo;
-- `Tic-tac-toe` será recuperado de outro local ou marcado como incompleto.
-
-
-## Decisões de organização (dezembro de 2026)
-
-- `MiniProjects/`: manter as quatro cópias como arquivo histórico; não excluir.
-- `Delivery-Driver` e `Project1`: transferir para `Unity-Games`, preservando primeiro a cópia de origem. O script `mover_projetos_unity.sh` realiza a cópia, valida o destino e solicita confirmação antes de remover da origem.
-- `Tic-tac-toe`: reconstrução funcional concluída em `projects/Tic-tac-toe/index.html`.
+## Limites desta auditoria
+- A presença de `index.html` não garante que a aplicação esteja completa.
+- Projetos React/Vite/Angular precisam de build e configuração adequada de caminhos.
+- GitHub Pages não executa PHP, Python, Node.js ou outros backends.
+- Este catálogo é um inventário técnico preliminar; não afirma que todos os projetos foram executados ou testados.
