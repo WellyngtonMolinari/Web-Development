@@ -4,6 +4,8 @@ Projetos de desenvolvimento web, interfaces, aplicações frontend e experiênci
 
 Este repositório reúne **31 projetos**, preservados em pastas individuais dentro de `projects/`.
 
+**[Consultar catálogo técnico e situação das demonstrações](./CATALOGO.md)** — inventário preliminar dos 31 projetos, com classificação de hospedagem e próximas verificações.
+
 ## Projetos
 
 - [Ola-Mundo](./projects/Ola-Mundo/)
