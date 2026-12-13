@@ -75,15 +75,15 @@ A comparação dos hashes Git dos arquivos confirma que estes quatro diretórios
 - `react-tic-tac-toe`
 - `react-todo-list`
 
-Os arquivos de código e recursos comparados têm os mesmos hashes. As cópias aninhadas não devem ser apagadas sem uma decisão explícita: podem ser mantidas como registro da organização original ou removidas em uma limpeza posterior, preservando a cópia principal.
+Os arquivos de código e recursos comparados têm os mesmos hashes. **Decisão tomada: manter as cópias de `MiniProjects/` como arquivo histórico.** Nenhuma dessas pastas será apagada.
 
 ### Projetos com estrutura Unity
 
-`Delivery-Driver` e `Project1` contêm a estrutura típica de projetos Unity (`Assets/`, `Packages/` e `ProjectSettings/`). São candidatos a transferência para o agrupador `Unity-Games`, mas a mudança de pasta precisa ser planejada para preservar a origem e atualizar os índices.
+`Delivery-Driver` e `Project1` contêm a estrutura típica de projetos Unity (`Assets/`, `Packages/` e `ProjectSettings/`). **Decisão tomada: transferir ambos para `Unity-Games`.** Foi preparado um script que copia primeiro os dois projetos para o destino, verifica a cópia e só então pede autorização separada para removê-los da origem. A transferência ainda depende da execução desse script no computador local.
 
 ### Tic-tac-toe
 
-O `index.html` de `projects/Tic-tac-toe/` contém apenas a estrutura HTML vazia, sem interface ou lógica de jogo visível. Não deve receber link de demonstração até que o conteúdo seja recuperado ou o projeto seja reconstruído.
+O `index.html` foi reconstruído como jogo da velha funcional para dois jogadores, com placar, detecção de vitória/empate, nova rodada e reinício do placar. [Abrir o código do jogo](./projects/Tic-tac-toe/index.html). A demonstração publicada ainda depende da ativação e validação do GitHub Pages.
 
 ### Próxima decisão de organização
 
@@ -91,3 +91,10 @@ Antes de mover ou excluir qualquer pasta, definir se:
 - as cópias de `MiniProjects/` serão mantidas como arquivo histórico ou removidas após confirmação;
 - `Delivery-Driver` e `Project1` serão movidos para `Unity-Games` ou apenas referenciados no catálogo;
 - `Tic-tac-toe` será recuperado de outro local ou marcado como incompleto.
+
+
+## Decisões de organização (dezembro de 2026)
+
+- `MiniProjects/`: manter as quatro cópias como arquivo histórico; não excluir.
+- `Delivery-Driver` e `Project1`: transferir para `Unity-Games`, preservando primeiro a cópia de origem. O script `mover_projetos_unity.sh` realiza a cópia, valida o destino e solicita confirmação antes de remover da origem.
+- `Tic-tac-toe`: reconstrução funcional concluída em `projects/Tic-tac-toe/index.html`.
