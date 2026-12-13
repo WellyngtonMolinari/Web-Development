@@ -42,9 +42,9 @@
 | [JavaScript](./projects/JavaScript/) | subpastas `confetes` e `contdown` | Inventariar cada exercício e seus arquivos de entrada. |
 | [MiniProjects](./projects/MiniProjects/) | contém cópias/subpastas de quatro projetos | Comparar com projetos de mesmo nome na raiz e evitar duplicação. |
 | [Templates-HTML](./projects/Templates-HTML/) | temas Backend e Frontend | Inspecionar cada tema e suas dependências. |
-| [Tic-tac-toe](./projects/Tic-tac-toe/) | `index.html` muito pequeno, sem conteúdo de jogo visível | Verificar se está incompleto ou se arquivos faltam. |
-| [Delivery-Driver](./projects/Delivery-Driver/) | estrutura Unity: Assets, Packages e ProjectSettings | Reclassificar para Unity-Games ou manter referência cruzada. |
-| [Project1](./projects/Project1/) | estrutura Unity: Assets, Packages e ProjectSettings | Reclassificar para Unity-Games ou manter referência cruzada. |
+| [Tic-tac-toe](./projects/Tic-tac-toe/) | Jogo da velha reconstruído em HTML, CSS e JavaScript | Candidato a GitHub Pages; validar no navegador antes de publicar. |
+| [Delivery-Driver](./projects/Delivery-Driver/) | Projeto Unity; cópia preservada neste repositório e consolidada em Unity-Games | Abrir pela versão consolidada em [Unity-Games](https://github.com/WellyngtonMolinari/Unity-Games). |
+| [Project1](./projects/Project1/) | Projeto Unity; cópia preservada neste repositório e consolidada em Unity-Games | Abrir pela versão consolidada em [Unity-Games](https://github.com/WellyngtonMolinari/Unity-Games). |
 | [mern-fullstack](./projects/mern-fullstack/) | somente `.gitattributes` visível na raiz | Inspecionar histórico/árvore e confirmar se conteúdo foi migrado. |
 | [react-native-app](./projects/react-native-app/) | somente README.MD visível na raiz | Inspecionar README e confirmar se o código foi migrado. |
 
