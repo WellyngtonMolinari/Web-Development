@@ -14,7 +14,7 @@ Este repositório reúne **31 projetos**, preservados em pastas individuais dent
 - [ProjetoModel](./projects/ProjetoModel/)
 - [responsive-car-website](./projects/responsive-car-website/)
 - [netflix-clone](./projects/netflix-clone/)
-- [Tic-tac-toe](./projects/Tic-tac-toe/)
+- [Tic-tac-toe — jogo funcional](./projects/Tic-tac-toe/index.html)
 - [mobile-app](./projects/mobile-app/)
 - [react-todo-list](./projects/react-todo-list/)
 - [Best-links](./projects/Best-links/)
