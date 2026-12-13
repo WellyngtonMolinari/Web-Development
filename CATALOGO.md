@@ -62,3 +62,32 @@
 - Um projeto React/Vite/Angular precisa de build e configuração adequada de caminhos.
 - GitHub Pages não executa PHP, Python, Node.js ou outros backends.
 - Nenhum projeto foi alterado ou publicado por este inventário.
+
+
+## Achados confirmados na segunda inspeção
+
+### Cópias repetidas em `MiniProjects/`
+
+A comparação dos hashes Git dos arquivos confirma que estes quatro diretórios dentro de `MiniProjects/` repetem os projetos já presentes na raiz de `projects/`:
+
+- `grocery-shopping-list-app`
+- `memento`
+- `react-tic-tac-toe`
+- `react-todo-list`
+
+Os arquivos de código e recursos comparados têm os mesmos hashes. As cópias aninhadas não devem ser apagadas sem uma decisão explícita: podem ser mantidas como registro da organização original ou removidas em uma limpeza posterior, preservando a cópia principal.
+
+### Projetos com estrutura Unity
+
+`Delivery-Driver` e `Project1` contêm a estrutura típica de projetos Unity (`Assets/`, `Packages/` e `ProjectSettings/`). São candidatos a transferência para o agrupador `Unity-Games`, mas a mudança de pasta precisa ser planejada para preservar a origem e atualizar os índices.
+
+### Tic-tac-toe
+
+O `index.html` de `projects/Tic-tac-toe/` contém apenas a estrutura HTML vazia, sem interface ou lógica de jogo visível. Não deve receber link de demonstração até que o conteúdo seja recuperado ou o projeto seja reconstruído.
+
+### Próxima decisão de organização
+
+Antes de mover ou excluir qualquer pasta, definir se:
+- as cópias de `MiniProjects/` serão mantidas como arquivo histórico ou removidas após confirmação;
+- `Delivery-Driver` e `Project1` serão movidos para `Unity-Games` ou apenas referenciados no catálogo;
+- `Tic-tac-toe` será recuperado de outro local ou marcado como incompleto.
