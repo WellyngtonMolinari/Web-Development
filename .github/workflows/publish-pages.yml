@@ -1,0 +1,85 @@
+name: Publish Web Development Projects
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare website
+        run: |
+          mkdir -p site/projects
+
+          for project in \
+            Formulario \
+            TechMind-website \
+            Tic-tac-toe \
+            imcjavascript \
+            prod \
+            responsive-car-website
+          do
+            cp -a "projects/$project" site/projects/
+          done
+
+          touch site/.nojekyll
+
+          cat > site/index.html <<'HTML'
+          <!DOCTYPE html>
+          <html lang="pt-BR">
+          <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Web Development | Projetos</title>
+            <style>
+              body{font-family:Arial,sans-serif;max-width:900px;margin:50px auto;padding:20px;background:#101827;color:#f5f5f5}
+              h1{color:#7dd3fc}
+              .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+              a{display:block;padding:22px;background:#1e293b;border-radius:12px;color:#7dd3fc;text-decoration:none}
+              a:hover{background:#334155}
+            </style>
+          </head>
+          <body>
+            <h1>Web Development</h1>
+            <p>Projetos e experimentos de desenvolvimento web.</p>
+            <div class="projects">
+              <a href="projects/Formulario/">Formulario</a>
+              <a href="projects/TechMind-website/">TechMind Website</a>
+              <a href="projects/Tic-tac-toe/">Tic-tac-toe</a>
+              <a href="projects/imcjavascript/">IMC JavaScript</a>
+              <a href="projects/prod/">Prod</a>
+              <a href="projects/responsive-car-website/">Responsive Car Website</a>
+            </div>
+          </body>
+          </html>
+          HTML
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
