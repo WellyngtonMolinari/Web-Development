@@ -13,7 +13,7 @@ A página apresenta os projetos por estágio, com filtros e busca:
 - **Em desenvolvimento:** projetos que ainda dependem de integrações, backend ou configuração.
 - **Arquivo:** cópias históricas e projetos reservados.
 
-O portfólio reúne 31 pastas de projetos preservadas no repositório e também destaca três demonstrações internas originadas da pasta `Ola-Mundo`.
+O portfólio reúne 31 pastas de projetos preservadas neste repositório, três demonstrações internas originadas da pasta `Ola-Mundo` e dois projetos selecionados de repositórios privados: `Cantina Total` e `KAG Brasil Ranking`. Os códigos desses dois projetos continuam privados; apenas o KAG Brasil Ranking possui demonstração pública.
 
 ## Estrutura
 
