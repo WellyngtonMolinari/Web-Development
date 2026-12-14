@@ -50,8 +50,8 @@ Este repositório preserva 31 pastas de projetos. O portfólio também apresenta
 - [Best Links](./projects/Best-links/)
 - [MERN Fullstack](./projects/mern-fullstack/)
 - [React Native App](./projects/react-native-app/)
-- [Delivery Driver](https://github.com/WellyngtonMolinari/Unity-Games)
-- [Project1 — Unity](https://github.com/WellyngtonMolinari/Unity-Games)
+- Delivery Driver *(código em repositório privado)*
+- Project1 — Unity *(código em repositório privado)*
 - **GitHub Language Tracker** *(código privado)* — protótipo Flask para consultar linguagens dos repositórios via API do GitHub; requer configuração segura de credenciais.
 
 ## Em desenvolvimento — 13
