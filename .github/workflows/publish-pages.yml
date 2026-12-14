@@ -28,6 +28,11 @@ jobs:
           cp -a "projects/Bootstrap/Projeto Web" site/projects/Bootstrap
           sed -i 's|http://code.jquery.com|https://code.jquery.com|g' site/projects/Bootstrap/index.html
 
+          cp -a projects/Ola-Mundo/estudoscss site/projects/Estudos-CSS
+          cp -a projects/Ola-Mundo/projetosite site/projects/Projeto-Site
+          cp -a projects/Ola-Mundo/projetoparallax site/projects/Projeto-Parallax
+          rm -f site/projects/Projeto-Parallax/lua.html
+
           for project in \
             Formulario \
             TechMind-website \
@@ -73,6 +78,9 @@ jobs:
               <a href="projects/responsive-car-website/">Responsive Car Website</a>
               <a href="projects/react-todo-list/">React Todo List</a>
               <a href="projects/Bootstrap/">Bootstrap - Mobili</a>
+              <a href="projects/Estudos-CSS/">Estudos de CSS</a>
+              <a href="projects/Projeto-Site/">Primeiro site</a>
+              <a href="projects/Projeto-Parallax/">Projeto Parallax</a>
             </div>
           </body>
           </html>
