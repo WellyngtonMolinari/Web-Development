@@ -149,8 +149,8 @@ jobs:
                   <div class="hero-actions"><a class="button primary" href="#projetos">Explorar projetos ↓</a><a class="button" href="https://github.com/WellyngtonMolinari" target="_blank" rel="noopener">Ver perfil no GitHub ↗</a></div>
                 </section>
                 <section class="stats" aria-label="Resumo do portfólio">
-                  <div class="stat"><strong>34</strong><span>projetos catalogados</span></div>
-                  <div class="stat"><strong>6</strong><span>demonstrações funcionais</span></div>
+                  <div class="stat"><strong>36</strong><span>projetos catalogados</span></div>
+                  <div class="stat"><strong>8</strong><span>projetos funcionais</span></div>
                   <div class="stat"><strong>8</strong><span>em desenvolvimento</span></div>
                   <div class="stat"><strong>16</strong><span>estudos e exercícios</span></div>
                 </section>
@@ -166,8 +166,8 @@ jobs:
               <main class="wrap" id="projetos">
                 <div class="section-head"><div><div class="eyebrow">Seleção de trabalhos</div><h2>Todos os projetos</h2><p>Explore o catálogo completo e filtre pelo estágio ou pesquise por nome, tecnologia ou descrição.</p></div></div>
                 <div class="toolbar" role="group" aria-label="Filtrar projetos">
-                  <button class="filter active" data-filter="all">Todos (34)</button>
-                  <button class="filter" data-filter="functional">Funcionais (6)</button>
+                  <button class="filter active" data-filter="all">Todos (36)</button>
+                  <button class="filter" data-filter="functional">Funcionais (8)</button>
                   <button class="filter" data-filter="interface">Sites e interfaces (2)</button>
                   <button class="filter" data-filter="study">Estudos (16)</button>
                   <button class="filter" data-filter="development">Em desenvolvimento (8)</button>
@@ -204,6 +204,16 @@ jobs:
             <div class="card-top"><span class="status functional">Funcional · demonstração</span><span class="number">06</span></div>
             <h3>Formulário de Cadastro Angular</h3><p>Aplicação com formulário de cadastro e tela de relatório dos dados preenchidos. Build estático preparado para Pages.</p><div class="tags"><span>Angular</span><span>TypeScript</span></div>
             <div class="card-links"><a class="link primary" href="projects/formulario-cadastro-angular/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/formulario-cadastro-angular" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+          </article>
+          <article class="project-card" data-status="functional" data-kind="apps">
+            <div class="card-top"><span class="status functional">Funcional · código privado</span><span class="number">07</span></div>
+            <h3>Cantina Total — Calculadora de Pedidos</h3><p>Interface para selecionar produtos e quantidades, calcular o total do pedido e mostrar o troco dentro de um limite definido.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="card-links"><span class="link">Código mantido em repositório privado</span></div>
+          </article>
+          <article class="project-card" data-status="functional" data-kind="dashboard">
+            <div class="card-top"><span class="status functional">Funcional · código privado</span><span class="number">08</span></div>
+            <h3>KAG Brasil Ranking</h3><p>Painel de classificação de jogadores com atualização em tempo real, estatísticas de abates e mortes e cálculo de KDR via Firebase.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span></div>
+            <div class="card-links"><a class="link primary" href="https://wellyngtonmolinari.github.io/KAGBrasilRanking/" target="_blank" rel="noopener">Ver demonstração ↗</a><span class="link">Código mantido em repositório privado</span></div>
           </article>
           <article class="project-card" data-status="interface" data-kind="websites">
             <div class="card-top"><span class="status interface">Site / interface</span><span class="number">07</span></div>
