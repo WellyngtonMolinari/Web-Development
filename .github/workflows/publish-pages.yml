@@ -375,16 +375,6 @@ jobs:
             <h3>React Native App</h3><p>Referência de projeto React Native cuja estrutura de código ainda precisa ser recuperada ou completada.</p><div class="tags"><span>React Native</span><span>Em revisão</span></div>
             <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/react-native-app" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
-          <article class="project-card" data-status="study" data-kind="games">
-            <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">32</span></div>
-            <h3>Delivery Driver</h3><p>Projeto de jogo desenvolvido em Unity, preservado também no repositório agregador Unity-Games.</p><div class="tags"><span>Unity</span><span>C#</span></div>
-            <div class="card-links"><span class="link">Código mantido em repositório privado</span></div>
-          </article>
-          <article class="project-card" data-status="study" data-kind="games">
-            <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">33</span></div>
-            <h3>Project1 — Unity</h3><p>Projeto Unity preservado no repositório agregador de jogos.</p><div class="tags"><span>Unity</span><span>C#</span></div>
-            <div class="card-links"><span class="link">Código mantido em repositório privado</span></div>
-          </article>
           <article class="project-card" data-status="archive" data-kind="archive">
             <div class="card-top"><span class="status archive">Arquivo / reservado</span><span class="number">34</span></div>
             <h3>Projeto reservado</h3><p>Um projeto foi mantido fora da demonstração pública por conter informações pessoais que precisam de autorização e revisão.</p><div class="tags"><span>Acesso restrito</span></div>
