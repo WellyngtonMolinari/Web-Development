@@ -18,7 +18,7 @@ Os projetos são agrupados em:
 
 ## Projetos incluídos
 
-O diretório [`projects/`](./projects/) contém 31 pastas:
+O diretório [`projects/`](./projects/) contém 29 pastas:
 
 | Projeto | Tecnologias ou conteúdo |
 |---|---|
