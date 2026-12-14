@@ -24,12 +24,10 @@ O diretório [`projects/`](./projects/) contém 31 pastas:
 |---|---|
 | [Best-links](./projects/Best-links/) | Coleção de links e recursos |
 | [Bootstrap](./projects/Bootstrap/) | HTML, CSS e Bootstrap |
-| [Delivery-Driver](./projects/Delivery-Driver/) | Projeto Unity e scripts C# |
 | [Formulario](./projects/Formulario/) | HTML, CSS e JavaScript |
 | [JavaScript](./projects/JavaScript/) | Exercícios e testes em JavaScript |
 | [MiniProjects](./projects/MiniProjects/) | Coleção histórica de projetos pequenos |
 | [Ola-Mundo](./projects/Ola-Mundo/) | Exercícios de HTML, CSS e JavaScript |
-| [Project1](./projects/Project1/) | Projeto Unity e scripts C# |
 | [ProjetoModel](./projects/ProjetoModel/) | HTML, CSS e JavaScript |
 | [SocialMedia](./projects/SocialMedia/) | Interface inspirada em rede social |
 | [TechMind-website](./projects/TechMind-website/) | Site institucional |
