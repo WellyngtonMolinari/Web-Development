@@ -145,7 +145,7 @@ jobs:
                 <nav class="nav"><a class="brand" href="#">WM<span>.</span></a><div class="nav-links"><a href="#projetos">Projetos</a><a href="https://github.com/WellyngtonMolinari" target="_blank" rel="noopener">GitHub ↗</a></div></nav>
                 <section class="hero"><div class="eyebrow">Portfólio · Desenvolvimento de Software</div>
                   <h1>Construindo ideias<br>em <em>experiências digitais.</em></h1>
-                  <p>Projetos, aplicações e experimentos em desenvolvimento web. Aqui você encontra demonstrações funcionais, interfaces, estudos e projetos em evolução — cada um identificado pelo seu estágio real.</p>
+                  <p>Projetos e experimentos em desenvolvimento web, sistemas, automações e jogos. Aqui você encontra demonstrações, interfaces, estudos e projetos em evolução — cada um identificado pelo seu estágio real.</p>
                   <div class="hero-actions"><a class="button primary" href="#projetos">Explorar projetos ↓</a><a class="button" href="https://github.com/WellyngtonMolinari" target="_blank" rel="noopener">Ver perfil no GitHub ↗</a></div>
                 </section>
                 <section class="stats" aria-label="Resumo do portfólio">
