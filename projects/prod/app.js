@@ -2,7 +2,7 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/9.6.10/firebas
 import { getDatabase, ref, set, get, onValue, remove, push } from "https://www.gstatic.com/firebasejs/9.6.10/firebase-database.js";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyCX-yX0pbB1t3sWGleDRw-2YcMTzwX-rqI",
+    apiKey: "YOUR_FIREBASE_API_KEY",
     authDomain: "controle-producao-861ea.firebaseapp.com",
     databaseURL: "https://controle-producao-861ea-default-rtdb.firebaseio.com",
     projectId: "controle-producao-861ea",
