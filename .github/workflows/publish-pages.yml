@@ -25,25 +25,71 @@ jobs:
         run: |
           mkdir -p site/projects
 
-          cp -a "projects/Bootstrap/Projeto Web" site/projects/Bootstrap
-          sed -i 's|http://code.jquery.com|https://code.jquery.com|g' site/projects/Bootstrap/index.html
+          # Publicar os projetos existentes, sem dependências instaladas nem arquivos locais/segredos.
+          rsync -a \
+            --exclude='.git' \
+            --exclude='node_modules' \
+            --exclude='.env' \
+            --exclude='.env.*' \
+            --exclude='*.pem' \
+            --exclude='*.key' \
+            --exclude='*secret*' \
+            --exclude='*credential*' \
+            --exclude='*Neon*' \
+            --exclude='*neon*' \
+            --exclude='*Studio*' \
+            --exclude='*studio*' \
+            projects/ site/projects/
 
-          cp -a projects/Ola-Mundo/estudoscss site/projects/Estudos-CSS
-          cp -a projects/Ola-Mundo/projetosite site/projects/Projeto-Site
-          cp -a projects/Ola-Mundo/projetoparallax site/projects/Projeto-Parallax
+          # Deixar os projetos estáticos do Ola-Mundo acessíveis diretamente.
+          mkdir -p site/projects/Estudos-CSS site/projects/Projeto-Site site/projects/Projeto-Parallax
+          cp -a projects/Ola-Mundo/estudoscss/. site/projects/Estudos-CSS/
+          cp -a projects/Ola-Mundo/projetosite/. site/projects/Projeto-Site/
+          cp -a projects/Ola-Mundo/projetoparallax/. site/projects/Projeto-Parallax/
           rm -f site/projects/Projeto-Parallax/lua.html
 
-          for project in \
-            Formulario \
-            TechMind-website \
-            Tic-tac-toe \
-            imcjavascript \
-            prod \
-            responsive-car-website
-          do
-            cp -a "projects/$project" site/projects/
+          # Corrigir o caminho do demo Bootstrap e o recurso externo HTTP.
+          mkdir -p site/projects/Bootstrap
+          cp -a "projects/Bootstrap/Projeto Web/." site/projects/Bootstrap/
+          if [ -f site/projects/Bootstrap/index.html ]; then
+            sed -i 's|http://code.jquery.com|https://code.jquery.com|g' site/projects/Bootstrap/index.html
+          fi
+
+          # Gerar o catálogo automaticamente com todos os diretórios publicados.
+          cat > site/index.html <<'HTML'
+          <!DOCTYPE html>
+          <html lang="pt-BR">
+          <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Web Development | Projetos</title>
+            <style>
+              body{font-family:Arial,sans-serif;max-width:1100px;margin:40px auto;padding:20px;background:#101827;color:#f5f5f5}
+              h1{color:#7dd3fc}
+              .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+              a{display:block;padding:20px;background:#1e293b;border-radius:12px;color:#7dd3fc;text-decoration:none;overflow-wrap:anywhere}
+              a:hover{background:#334155}
+            </style>
+          </head>
+          <body>
+            <h1>Web Development</h1>
+            <p>Projetos, aplicações e experimentos de desenvolvimento web.</p>
+            <div class="projects">
+          HTML
+
+          for project in site/projects/*/; do
+            [ -d "$project" ] || continue
+            name=$(basename "$project")
+            printf '      <a href="projects/%s/">%s</a>\n' "$name" "$name" >> site/index.html
           done
 
+          cat >> site/index.html <<'HTML'
+            </div>
+          </body>
+          </html>
+          HTML
+
+          # Gerar versões estáticas dos aplicativos React.
           npm ci --prefix projects/react-todo-list
           npm run build --prefix projects/react-todo-list
           mkdir -p site/projects/react-todo-list
@@ -55,42 +101,6 @@ jobs:
           cp -a projects/react-tic-tac-toe/build/. site/projects/react-tic-tac-toe/
 
           touch site/.nojekyll
-
-          cat > site/index.html <<'HTML'
-          <!DOCTYPE html>
-          <html lang="pt-BR">
-          <head>
-            <meta charset="UTF-8">
-            <meta name="viewport" content="width=device-width, initial-scale=1">
-            <title>Web Development | Projetos</title>
-            <style>
-              body{font-family:Arial,sans-serif;max-width:900px;margin:50px auto;padding:20px;background:#101827;color:#f5f5f5}
-              h1{color:#7dd3fc}
-              .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-              a{display:block;padding:22px;background:#1e293b;border-radius:12px;color:#7dd3fc;text-decoration:none}
-              a:hover{background:#334155}
-            </style>
-          </head>
-          <body>
-            <h1>Web Development</h1>
-            <p>Projetos e experimentos de desenvolvimento web.</p>
-            <div class="projects">
-              <a href="projects/Formulario/">Formulario</a>
-              <a href="projects/TechMind-website/">TechMind Website</a>
-              <a href="projects/Tic-tac-toe/">Tic-tac-toe</a>
-              <a href="projects/imcjavascript/">IMC JavaScript</a>
-              <a href="projects/prod/">Prod</a>
-              <a href="projects/responsive-car-website/">Responsive Car Website</a>
-              <a href="projects/react-todo-list/">React Todo List</a>
-              <a href="projects/Bootstrap/">Bootstrap - Mobili</a>
-              <a href="projects/Estudos-CSS/">Estudos de CSS</a>
-              <a href="projects/Projeto-Site/">Primeiro site</a>
-              <a href="projects/Projeto-Parallax/">Projeto Parallax</a>
-              <a href="projects/react-tic-tac-toe/">React Tic-Tac-Toe</a>
-            </div>
-          </body>
-          </html>
-          HTML
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
