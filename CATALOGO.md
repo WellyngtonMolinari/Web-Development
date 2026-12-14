@@ -22,8 +22,8 @@ Este repositório preserva 31 pastas de projetos. O portfólio também apresenta
 | [Memento](./projects/memento/) | Jogo da memória em React. |
 | [Calculadora de IMC](./projects/imcjavascript/) | Cálculo e classificação a partir de peso e altura. |
 | [Formulário Angular](./projects/formulario-cadastro-angular/) | Formulário e relatório dos dados preenchidos. |
-| **Cantina Total — Calculadora de Pedidos** *(código privado)* | Seleção de produtos e quantidades, cálculo do total e do troco dentro de um limite. | [Repositório privado](https://github.com/WellyngtonMolinari/Business-Systems/tree/main/projects/Cantina-Total) |
-| **KAG Brasil Ranking** *(código privado)* | Ranking de jogadores com atualização em tempo real, estatísticas de abates/mortes e KDR via Firebase. | [Demonstração pública](https://wellyngtonmolinari.github.io/KAGBrasilRanking/) · [código no repositório privado](https://github.com/WellyngtonMolinari/Gaming-Community/tree/main/projects/KAGBrasilRanking) |
+| **Cantina Total — Calculadora de Pedidos** *(código privado)* | Seleção de produtos e quantidades, cálculo do total e do troco dentro de um limite. |
+| **KAG Brasil Ranking** *(código privado)* | Ranking de jogadores com atualização em tempo real, estatísticas de abates/mortes e KDR via Firebase. [Demonstração pública](https://wellyngtonmolinari.github.io/KAGBrasilRanking/). |
 
 ## Sites e interfaces — 2
 
