@@ -149,10 +149,10 @@ jobs:
                   <div class="hero-actions"><a class="button primary" href="#projetos">Explorar projetos ↓</a><a class="button" href="https://github.com/WellyngtonMolinari" target="_blank" rel="noopener">Ver perfil no GitHub ↗</a></div>
                 </section>
                 <section class="stats" aria-label="Resumo do portfólio">
-                  <div class="stat"><strong>42</strong><span>projetos catalogados</span></div>
+                  <div class="stat"><strong>43</strong><span>projetos catalogados</span></div>
                   <div class="stat"><strong>8</strong><span>projetos funcionais</span></div>
                   <div class="stat"><strong>13</strong><span>em desenvolvimento</span></div>
-                  <div class="stat"><strong>17</strong><span>estudos e exercícios</span></div>
+                  <div class="stat"><strong>18</strong><span>estudos e exercícios</span></div>
                 </section>
               </header>
               <section class="wrap featured" aria-label="Projetos funcionais em destaque">
@@ -166,10 +166,10 @@ jobs:
               <main class="wrap" id="projetos">
                 <div class="section-head"><div><div class="eyebrow">Seleção de trabalhos</div><h2>Todos os projetos</h2><p>Explore o catálogo completo e filtre pelo estágio ou pesquise por nome, tecnologia ou descrição.</p></div></div>
                 <div class="toolbar" role="group" aria-label="Filtrar projetos">
-                  <button class="filter active" data-filter="all">Todos (42)</button>
+                  <button class="filter active" data-filter="all">Todos (43)</button>
                   <button class="filter" data-filter="functional">Funcionais (8)</button>
                   <button class="filter" data-filter="interface">Sites e interfaces (2)</button>
-                  <button class="filter" data-filter="study">Estudos (17)</button>
+                  <button class="filter" data-filter="study">Estudos (18)</button>
                   <button class="filter" data-filter="development">Em desenvolvimento (13)</button>
                   <button class="filter" data-filter="archive">Arquivo (2)</button>
                   <input id="search" class="search" type="search" placeholder="Buscar projeto ou tecnologia..." aria-label="Buscar projetos">
@@ -384,6 +384,11 @@ jobs:
             <div class="card-top"><span class="status development">Protótipo · código privado</span><span class="number">42</span></div>
             <h3>Agent Shopee</h3><p>API FastAPI para pipeline ETL, indicadores de produtos, recomendações de oportunidades, plano semanal e relatório mensal em PDF. A versão documentada ainda utiliza dados simulados em parte do fluxo.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>ETL</span><span>SQL</span><span>PDF</span></div>
             <div class="card-links"><span class="link">Código mantido em repositório privado</span></div>
+          </article>
+          <article class="project-card" data-status="study" data-kind="games">
+            <div class="card-top"><span class="status study">Protótipo / demonstração · código privado</span><span class="number">43</span></div>
+            <h3>Snow-Boarder</h3><p>Jogo de snowboard desenvolvido com Unity, com demonstração jogável hospedada externamente.</p><div class="tags"><span>Unity</span><span>C#</span><span>Game Development</span></div>
+            <div class="card-links"><a class="link primary" href="https://simmer.io/@Wellyngton/snowboarder" target="_blank" rel="noopener">Jogar demonstração ↗</a><span class="link">Código mantido em repositório privado</span></div>
           </article>
                 </div>
                 <p id="empty" hidden style="color:var(--muted);padding:30px 0">Nenhum projeto encontrado com esse filtro.</p>
