@@ -55,7 +55,47 @@ jobs:
             sed -i 's|http://code.jquery.com|https://code.jquery.com|g' site/projects/Bootstrap/index.html
           fi
 
-          # Gerar o catálogo automaticamente com todos os diretórios publicados.
+          # Gerar versões estáticas dos aplicativos React.
+          npm ci --prefix projects/react-todo-list
+          npm run build --prefix projects/react-todo-list
+          mkdir -p site/projects/react-todo-list
+          cp -a projects/react-todo-list/dist/. site/projects/react-todo-list/
+
+          npm ci --prefix projects/react-tic-tac-toe
+          CI=false npm run build --prefix projects/react-tic-tac-toe
+          mkdir -p site/projects/react-tic-tac-toe
+          cp -a projects/react-tic-tac-toe/build/. site/projects/react-tic-tac-toe/
+
+          # Criar uma página de entrada para projetos que são código-fonte ou não têm index.html na raiz.
+          # Isso evita links quebrados e mantém todos os projetos acessíveis pela vitrine.
+          mkdir -p site/projects/thaisrafaelli
+          cat > site/projects/thaisrafaelli/index.html <<'HTML'
+          <!DOCTYPE html>
+          <html lang="pt-BR"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Projeto Thais Rafaelli</title>
+          <body style="font-family:Arial,sans-serif;max-width:760px;margin:60px auto;padding:24px;line-height:1.6">
+            <h1>Projeto Thais Rafaelli</h1>
+            <p>Este projeto está catalogado, mas sua demonstração pública está temporariamente indisponível enquanto revisamos informações pessoais e dados de contato.</p>
+          </body></html>
+          HTML
+
+          for project in site/projects/*/; do
+            [ -d "$project" ] || continue
+            name=$(basename "$project")
+            if [ ! -f "$project/index.html" ]; then
+              mkdir -p "$project"
+              cat > "$project/index.html" <<HTML
+          <!DOCTYPE html>
+          <html lang="pt-BR">
+          <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>$name | Projeto</title>
+          <style>body{font-family:Arial,sans-serif;max-width:760px;margin:60px auto;padding:24px;background:#101827;color:#f5f5f5;line-height:1.6}a{color:#7dd3fc}</style></head>
+          <body><h1>$name</h1><p>Projeto incluído no catálogo. Esta pasta contém arquivos-fonte ou uma aplicação que precisa de configuração/servidor próprio para execução.</p>
+          <p><a href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/$name">Consultar arquivos-fonte no GitHub</a></p></body></html>
+          HTML
+            fi
+          done
+
+          # Gerar o catálogo automaticamente com todos os projetos disponíveis.
           cat > site/index.html <<'HTML'
           <!DOCTYPE html>
           <html lang="pt-BR">
@@ -88,17 +128,6 @@ jobs:
           </body>
           </html>
           HTML
-
-          # Gerar versões estáticas dos aplicativos React.
-          npm ci --prefix projects/react-todo-list
-          npm run build --prefix projects/react-todo-list
-          mkdir -p site/projects/react-todo-list
-          cp -a projects/react-todo-list/dist/. site/projects/react-todo-list/
-
-          npm ci --prefix projects/react-tic-tac-toe
-          CI=false npm run build --prefix projects/react-tic-tac-toe
-          mkdir -p site/projects/react-tic-tac-toe
-          cp -a projects/react-tic-tac-toe/build/. site/projects/react-tic-tac-toe/
 
           touch site/.nojekyll
 
