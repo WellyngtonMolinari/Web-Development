@@ -82,6 +82,24 @@ jobs:
           mkdir -p site/projects/formulario-cadastro-angular
           cp -a projects/formulario-cadastro-angular/dist/formulario-cadastro/browser/. site/projects/formulario-cadastro-angular/
 
+          # Build do My Blog (Create React App).
+          npm ci --prefix projects/my-blog
+          CI=false npm run build --prefix projects/my-blog
+          rm -rf site/projects/my-blog
+          mkdir -p site/projects/my-blog
+          cp -a projects/my-blog/build/. site/projects/my-blog/
+
+          # Exportação estática do Netflix Clone (a API de exemplo não faz parte do frontend).
+          cd projects/netflix-clone
+          npm ci
+          rm -rf pages/api
+          npm run build
+          npx next export -o out
+          cd ../..
+          rm -rf site/projects/netflix-clone
+          mkdir -p site/projects/netflix-clone
+          cp -a projects/netflix-clone/out/. site/projects/netflix-clone/
+
           # Criar uma página de entrada para projetos que são código-fonte ou não têm index.html na raiz.
           # Isso evita links quebrados e mantém todos os projetos acessíveis pela vitrine.
           mkdir -p site/projects/thaisrafaelli
