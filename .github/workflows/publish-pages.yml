@@ -77,7 +77,7 @@ jobs:
 
           # Build do formulário Angular em modo estático, sem servidor SSR.
           npm ci --prefix projects/formulario-cadastro-angular
-          npm run build --prefix projects/formulario-cadastro-angular -- --configuration development --output-mode=static
+          npm run build --prefix projects/formulario-cadastro-angular -- --configuration development --output-mode=static --base-href=/Web-Development/projects/formulario-cadastro-angular/
           rm -rf site/projects/formulario-cadastro-angular
           mkdir -p site/projects/formulario-cadastro-angular
           cp -a projects/formulario-cadastro-angular/dist/formulario-cadastro/browser/. site/projects/formulario-cadastro-angular/
