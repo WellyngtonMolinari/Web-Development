@@ -1,18 +1,20 @@
 // Combine and shuffle two arrays
+const asset = (name) => `${process.env.PUBLIC_URL}/assets/${name}`;
+
 const shuffle = () => {
-    const assets = [
-      { image: '/assets/css.png' },
-      { image: '/assets/html5.png' },
-      { image: '/assets/jquery.png'},
-      { image: '/assets/js.png' },
-      { image: '/assets/next.png' },
-      { image: '/assets/node.png' },
-      { image: '/assets/react.png'},
-      { image: '/assets/ts.png' },
-    ];
-    return [...assets, ...assets]
-      .sort(() => Math.random() - 0.5)
-      .map((card) => ({ ...card, id: Math.random() }));
-  };
-  
-  export default shuffle;
+  const assets = [
+    { image: asset('css.png') },
+    { image: asset('html5.png') },
+    { image: asset('jquery.png') },
+    { image: asset('js.png') },
+    { image: asset('next.png') },
+    { image: asset('node.png') },
+    { image: asset('react.png') },
+    { image: asset('ts.png') },
+  ];
+  return [...assets, ...assets]
+    .sort(() => Math.random() - 0.5)
+    .map((card) => ({ ...card, id: Math.random() }));
+};
+
+export default shuffle;
