@@ -2,7 +2,7 @@
 
 **Portfólio público:** https://wellyngtonmolinari.github.io/Web-Development/
 
-Este repositório preserva 31 pastas de projetos. O portfólio também apresenta três demonstrações internas extraídas de `Ola-Mundo` (Estudos de CSS, Projeto Site e Projeto Parallax), totalizando 34 itens catalogados na vitrine. Um projeto com dados pessoais foi mantido fora da demonstração pública.
+Este repositório preserva 31 pastas de projetos. O portfólio também apresenta três demonstrações internas extraídas de `Ola-Mundo` (Estudos de CSS, Projeto Site e Projeto Parallax) e dois projetos selecionados de repositórios privados (`Cantina Total` e `KAG Brasil Ranking`), totalizando 36 itens na vitrine. Os códigos privados não foram copiados para este repositório. Um projeto com dados pessoais foi mantido fora da demonstração pública.
 
 ## Critérios de classificação
 
@@ -12,7 +12,7 @@ Este repositório preserva 31 pastas de projetos. O portfólio também apresenta
 - **Em desenvolvimento:** depende de backend, serviços externos, integração ou finalização.
 - **Arquivo / reservado:** cópias históricas ou projeto temporariamente retido da vitrine.
 
-## Funcionais — 6
+## Funcionais — 8
 
 | Projeto | O que demonstra |
 |---|---|
@@ -22,6 +22,8 @@ Este repositório preserva 31 pastas de projetos. O portfólio também apresenta
 | [Memento](./projects/memento/) | Jogo da memória em React. |
 | [Calculadora de IMC](./projects/imcjavascript/) | Cálculo e classificação a partir de peso e altura. |
 | [Formulário Angular](./projects/formulario-cadastro-angular/) | Formulário e relatório dos dados preenchidos. |
+| **Cantina Total — Calculadora de Pedidos** *(código privado)* | Seleção de produtos e quantidades, cálculo do total e do troco dentro de um limite. | [Repositório privado](https://github.com/WellyngtonMolinari/Business-Systems/tree/main/projects/Cantina-Total) |
+| **KAG Brasil Ranking** *(código privado)* | Ranking de jogadores com atualização em tempo real, estatísticas de abates/mortes e KDR via Firebase. | [Demonstração pública](https://wellyngtonmolinari.github.io/KAGBrasilRanking/) · [código no repositório privado](https://github.com/WellyngtonMolinari/Gaming-Community/tree/main/projects/KAGBrasilRanking) |
 
 ## Sites e interfaces — 2
 
