@@ -39,6 +39,7 @@ jobs:
             --exclude='*neon*' \
             --exclude='*Studio*' \
             --exclude='*studio*' \
+            --exclude='thaisrafaelli' \
             projects/ site/projects/
 
           # Deixar os projetos estáticos do Ola-Mundo acessíveis diretamente.
