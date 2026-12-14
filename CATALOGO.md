@@ -2,7 +2,7 @@
 
 **Portfólio público:** https://wellyngtonmolinari.github.io/Web-Development/
 
-Este repositório preserva 31 pastas de projetos. O portfólio também apresenta três demonstrações internas extraídas de `Ola-Mundo` e nove projetos selecionados de repositórios privados, totalizando 43 itens na vitrine. Os códigos privados não foram copiados para este repositório. Um projeto com dados pessoais foi mantido fora da demonstração pública.
+Este repositório preserva 29 pastas de projetos. O portfólio também apresenta três demonstrações internas extraídas de `Ola-Mundo` e nove projetos selecionados de repositórios privados, totalizando 41 itens na vitrine. Os códigos privados não foram copiados para este repositório. Um projeto com dados pessoais foi mantido fora da demonstração pública.
 
 ## Critérios de classificação
 
@@ -32,7 +32,7 @@ Este repositório preserva 31 pastas de projetos. O portfólio também apresenta
 | [TechMind Informática](./projects/TechMind-website/) | Website institucional e apresentação de serviços. |
 | [Vortx — Website de carros](./projects/responsive-car-website/) | Interface responsiva para apresentação de veículos. |
 
-## Estudos e exercícios — 18
+## Estudos e exercícios — 16
 
 - [Bootstrap — Mobili](./projects/Bootstrap/)
 - [Estudos de CSS](./projects/Ola-Mundo/estudoscss)
@@ -48,8 +48,6 @@ Este repositório preserva 31 pastas de projetos. O portfólio também apresenta
 - [Best Links](./projects/Best-links/)
 - [MERN Fullstack](./projects/mern-fullstack/)
 - [React Native App](./projects/react-native-app/)
-- Delivery Driver *(código em repositório privado)*
-- Project1 — Unity *(código em repositório privado)*
 - **GitHub Language Tracker** *(código privado)* — protótipo Flask para consultar linguagens dos repositórios via API do GitHub; requer configuração segura de credenciais.
 - **Snow-Boarder** *(código privado)* — jogo Unity com [demonstração jogável pública](https://simmer.io/@Wellyngton/snowboarder).
 
