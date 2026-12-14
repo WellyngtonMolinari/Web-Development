@@ -24,7 +24,7 @@ O portfólio reúne 31 pastas de projetos preservadas neste repositório, três 
 ## Repositórios relacionados
 
 - [Perfil GitHub](https://github.com/WellyngtonMolinari)
-- [Unity-Games](https://github.com/WellyngtonMolinari/Unity-Games) — projetos Unity consolidados.
+- Unity-Games — repositório privado com projetos Unity consolidados.
 
 ## Observações
 
