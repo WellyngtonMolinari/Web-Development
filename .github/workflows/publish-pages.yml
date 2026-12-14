@@ -348,7 +348,7 @@ jobs:
           <article class="project-card" data-status="study" data-kind="games">
             <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">33</span></div>
             <h3>Project1 — Unity</h3><p>Projeto Unity preservado no repositório agregador de jogos.</p><div class="tags"><span>Unity</span><span>C#</span></div>
-            <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Unity-Games" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+            <div class="card-links"><span class="link">Código mantido em repositório privado</span></div>
           </article>
           <article class="project-card" data-status="archive" data-kind="archive">
             <div class="card-top"><span class="status archive">Arquivo / reservado</span><span class="number">34</span></div>
