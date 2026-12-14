@@ -24,8 +24,6 @@ Este repositório preserva 31 pastas de projetos. O portfólio também apresenta
 | [Formulário Angular](./projects/formulario-cadastro-angular/) | Formulário e relatório dos dados preenchidos. |
 | **Cantina Total — Calculadora de Pedidos** *(código privado)* | Seleção de produtos e quantidades, cálculo do total e do troco dentro de um limite. |
 | **KAG Brasil Ranking** *(código privado)* | Ranking com atualização em tempo real, estatísticas de kills/deaths e KDR. [Demonstração pública](https://wellyngtonmolinari.github.io/KAGBrasilRanking/). |
-| **Cantina Total — Calculadora de Pedidos** *(código privado)* | Seleção de produtos e quantidades, cálculo do total e do troco dentro de um limite. |
-| **KAG Brasil Ranking** *(código privado)* | Ranking de jogadores com atualização em tempo real, estatísticas de abates/mortes e KDR via Firebase. [Demonstração pública](https://wellyngtonmolinari.github.io/KAGBrasilRanking/). |
 
 ## Sites e interfaces — 2
 
