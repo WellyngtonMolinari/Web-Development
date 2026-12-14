@@ -2,7 +2,7 @@
 
 **Portfólio público:** https://wellyngtonmolinari.github.io/Web-Development/
 
-Este repositório preserva 31 pastas de projetos. O portfólio também apresenta três demonstrações internas extraídas de `Ola-Mundo` e sete projetos selecionados de repositórios privados, totalizando 41 itens na vitrine. Os códigos privados não foram copiados para este repositório. Um projeto com dados pessoais foi mantido fora da demonstração pública.
+Este repositório preserva 31 pastas de projetos. O portfólio também apresenta três demonstrações internas extraídas de `Ola-Mundo` e oito projetos selecionados de repositórios privados, totalizando 42 itens na vitrine. Os códigos privados não foram copiados para este repositório. Um projeto com dados pessoais foi mantido fora da demonstração pública.
 
 ## Critérios de classificação
 
@@ -54,7 +54,7 @@ Este repositório preserva 31 pastas de projetos. O portfólio também apresenta
 - [Project1 — Unity](https://github.com/WellyngtonMolinari/Unity-Games)
 - **GitHub Language Tracker** *(código privado)* — protótipo Flask para consultar linguagens dos repositórios via API do GitHub; requer configuração segura de credenciais.
 
-## Em desenvolvimento — 12
+## Em desenvolvimento — 13
 
 | Projeto | Dependência ou próxima etapa |
 |---|---|
@@ -70,6 +70,7 @@ Este repositório preserva 31 pastas de projetos. O portfólio também apresenta
 | **Audio to SRT** *(código privado)* | Ferramenta Python com Whisper para transcrição de áudio e geração de legendas SRT. |
 | **Fullstack POS** *(código privado)* | Sistema Laravel com módulos de produtos, clientes, fornecedores, equipe, despesas e ponto de venda; requer revisão e testes. |
 | **Painel de Pedidos** *(código privado)* | Painel operacional com Firebase e dashboard; integração de notificações ainda depende de serviço local. |
+| **Agent Shopee** *(código privado)* | API FastAPI com ETL, KPIs, recomendações, plano semanal e relatórios; parte do fluxo documentado usa dados simulados. |
 
 ## Arquivo e reservado — 2
 
