@@ -1,5 +1,5 @@
 import { ApplicationConfig } from '@angular/core';
-import { provideRouter, Routes } from '@angular/router';
+import { provideRouter, Routes, withHashLocation } from '@angular/router';
 import { FormularioComponent } from './formulario/formulario.component';
 import { RelatorioComponent } from './relatorio/relatorio.component';
 
@@ -10,5 +10,5 @@ const routes: Routes = [
 ];
 
 export const appConfig: ApplicationConfig = {
-  providers: [provideRouter(routes)],
+  providers: [provideRouter(routes, withHashLocation())],
 };
