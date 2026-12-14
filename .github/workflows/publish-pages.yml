@@ -129,41 +129,240 @@ jobs:
             fi
           done
 
-          # Gerar o catálogo automaticamente com todos os projetos disponíveis.
           cat > site/index.html <<'HTML'
-          <!DOCTYPE html>
+          <!doctype html>
           <html lang="pt-BR">
           <head>
-            <meta charset="UTF-8">
-            <meta name="viewport" content="width=device-width, initial-scale=1">
-            <title>Web Development | Projetos</title>
+            <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta name="theme-color" content="#0b1020">
+            <meta name="description" content="Portfólio de desenvolvimento web: aplicações, jogos, sites, estudos e projetos full-stack.">
+            <title>Wellyngton Molinari | Portfólio de Desenvolvimento</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
             <style>
-              body{font-family:Arial,sans-serif;max-width:1100px;margin:40px auto;padding:20px;background:#101827;color:#f5f5f5}
-              h1{color:#7dd3fc}
-              .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-              a{display:block;padding:20px;background:#1e293b;border-radius:12px;color:#7dd3fc;text-decoration:none;overflow-wrap:anywhere}
-              a:hover{background:#334155}
+              :root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--panel2:#18233a;--line:#273550;--text:#eef3ff;--muted:#a5b1c8;--accent:#7ce4c3;--blue:#8bbcff}
+              *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1c3150 0,transparent 42%),var(--bg);color:var(--text);font-family:"DM Sans",Arial,sans-serif;line-height:1.6}
+              a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid #ffffff14}.brand{font:700 18px "Space Grotesk";letter-spacing:-.04em}.brand span{color:var(--accent)}.nav-links{display:flex;gap:22px;color:var(--muted);font-size:13px}.nav-links a{text-decoration:none}.nav-links a:hover{color:var(--accent)}
+              .hero{padding:76px 0 48px;max-width:800px}.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}.hero h1{font:700 clamp(40px,7vw,70px)/1.04 "Space Grotesk";letter-spacing:-.055em;margin:16px 0 20px}.hero h1 em{color:var(--accent);font-style:normal}.hero p{max-width:680px;color:var(--muted);font-size:17px;margin:0}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.button{display:inline-flex;align-items:center;gap:8px;padding:12px 17px;border:1px solid var(--line);border-radius:9px;text-decoration:none;font-weight:700;font-size:13px}.button.primary{background:var(--accent);color:#0b1820;border-color:var(--accent)}
+              .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 56px}.stat{padding:18px;border:1px solid var(--line);background:#121a2dbb;border-radius:12px}.stat strong{display:block;font:700 27px "Space Grotesk"}.stat span{color:var(--muted);font-size:12px}
+              .section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:0 0 18px}.section-head h2{font:600 27px "Space Grotesk";letter-spacing:-.035em;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:4px 0 0}.toolbar{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 18px}.filter{border:1px solid var(--line);background:transparent;color:var(--muted);padding:9px 13px;border-radius:999px;font:600 12px "DM Sans";cursor:pointer}.filter.active,.filter:hover{background:var(--accent);border-color:var(--accent);color:#0b1820}.search{margin-left:auto;min-width:220px;max-width:100%;padding:10px 13px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--text);font:13px "DM Sans"}
+              .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.project-card{display:flex;flex-direction:column;min-height:260px;padding:19px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,#17223a,#10182a);transition:transform .18s,border-color .18s}.project-card:hover{transform:translateY(-3px);border-color:#58718e}.project-card[hidden]{display:none}.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.status{font-size:10px;letter-spacing:.02em;font-weight:700;border-radius:999px;padding:5px 8px;background:#28334a;color:#c6d2e8}.status.functional{background:#143b37;color:#8ce7c9}.status.interface{background:#1a3555;color:#a9d0ff}.status.study{background:#302b4a;color:#c6b9ff}.status.development{background:#47371e;color:#ffd18c}.status.archive{background:#353b46;color:#c1c8d3}.number{font:600 11px "Space Grotesk";color:#64748b}.project-card h3{font:600 19px "Space Grotesk";margin:17px 0 7px;letter-spacing:-.02em}.project-card p{font-size:13px;color:var(--muted);margin:0 0 15px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding:5px 0 14px}.tags span{font-size:10px;color:#9eacc3;background:#202d45;padding:4px 7px;border-radius:5px}.card-links{display:flex;gap:12px;flex-wrap:wrap;padding-top:12px;border-top:1px solid #ffffff12}.link{font-size:11px;font-weight:700;color:var(--blue);text-decoration:none}.link.primary{color:var(--accent)}.link:hover{text-decoration:underline}
+              .note{margin:42px 0 55px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:13px;background:#121a2d80}.note strong{color:var(--text)}footer{border-top:1px solid #ffffff14;padding:26px 0 38px;color:#8290a8;font-size:12px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}footer a{color:var(--accent);text-decoration:none}
+              @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}.nav-links{gap:12px;font-size:11px}.hero{padding:54px 0 34px}.hero p{font-size:15px}.grid{grid-template-columns:1fr}.stats{margin-bottom:40px}.section-head{display:block}.search{margin:4px 0 0;width:100%;min-width:0}.project-card{min-height:230px}}
             </style>
           </head>
           <body>
-            <h1>Web Development</h1>
-            <p>Projetos, aplicações e experimentos de desenvolvimento web.</p>
-            <div class="projects">
+            <header class="wrap">
+              <nav class="nav"><a class="brand" href="#">WM<span>.</span></a><div class="nav-links"><a href="#projetos">Projetos</a><a href="https://github.com/WellyngtonMolinari" target="_blank" rel="noopener">GitHub ↗</a></div></nav>
+              <section class="hero"><div class="eyebrow">Portfólio · Desenvolvimento de Software</div>
+                <h1>Construindo ideias<br>em <em>experiências digitais.</em></h1>
+                <p>Projetos, aplicações e experimentos em desenvolvimento web. Aqui você encontra demonstrações funcionais, interfaces, estudos e projetos em evolução — cada um identificado pelo seu estágio real.</p>
+                <div class="hero-actions"><a class="button primary" href="#projetos">Explorar projetos ↓</a><a class="button" href="https://github.com/WellyngtonMolinari" target="_blank" rel="noopener">Ver perfil no GitHub ↗</a></div>
+              </section>
+              <section class="stats" aria-label="Resumo do portfólio">
+                <div class="stat"><strong>34</strong><span>projetos catalogados</span></div>
+                <div class="stat"><strong>6</strong><span>demonstrações funcionais</span></div>
+                <div class="stat"><strong>8</strong><span>em desenvolvimento</span></div>
+                <div class="stat"><strong>16</strong><span>estudos e exercícios</span></div>
+              </section>
+            </header>
+            <main class="wrap" id="projetos">
+              <div class="section-head"><div><div class="eyebrow">Seleção de trabalhos</div><h2>Projetos em destaque</h2><p>Filtre por estágio ou pesquise pelo nome, tecnologia ou descrição.</p></div></div>
+              <div class="toolbar" role="group" aria-label="Filtrar projetos">
+                <button class="filter active" data-filter="all">Todos (34)</button>
+                <button class="filter" data-filter="functional">Funcionais (6)</button>
+                <button class="filter" data-filter="interface">Sites e interfaces (2)</button>
+                <button class="filter" data-filter="study">Estudos (16)</button>
+                <button class="filter" data-filter="development">Em desenvolvimento (8)</button>
+                <button class="filter" data-filter="archive">Arquivo (2)</button>
+                <input id="search" class="search" type="search" placeholder="Buscar projeto ou tecnologia..." aria-label="Buscar projetos">
+              </div>
+              <div class="grid" id="project-grid">
+        <article class="project-card" data-status="functional" data-kind="games">
+          <div class="card-top"><span class="status functional">Funcional · demonstração</span><span class="number">01</span></div>
+          <h3>Jogo da Velha</h3><p>Jogo para duas pessoas, com placar, detecção de vitória e empate, nova rodada e reinício.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="card-links"><a class="link primary" href="projects/Tic-tac-toe/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/Tic-tac-toe" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="functional" data-kind="games">
+          <div class="card-top"><span class="status functional">Funcional · demonstração</span><span class="number">02</span></div>
+          <h3>React Tic-Tac-Toe</h3><p>Jogo da velha em React com histórico de jogadas e possibilidade de voltar a movimentos anteriores.</p><div class="tags"><span>React</span><span>JavaScript</span></div>
+          <div class="card-links"><a class="link primary" href="projects/react-tic-tac-toe/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/react-tic-tac-toe" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="functional" data-kind="apps">
+          <div class="card-top"><span class="status functional">Funcional · demonstração</span><span class="number">03</span></div>
+          <h3>React Todo List</h3><p>Lista de tarefas com criação, conclusão e exclusão, salvando os dados no navegador.</p><div class="tags"><span>React</span><span>Vite</span><span>LocalStorage</span></div>
+          <div class="card-links"><a class="link primary" href="projects/react-todo-list/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/react-todo-list" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="functional" data-kind="games">
+          <div class="card-top"><span class="status functional">Funcional · demonstração</span><span class="number">04</span></div>
+          <h3>Memento — Memory Game</h3><p>Jogo da memória em React com pares de cartas, contagem de vitórias e opção de reiniciar.</p><div class="tags"><span>React</span><span>JavaScript</span></div>
+          <div class="card-links"><a class="link primary" href="projects/memento/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/memento" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="functional" data-kind="apps">
+          <div class="card-top"><span class="status functional">Funcional · demonstração</span><span class="number">05</span></div>
+          <h3>Calculadora de IMC</h3><p>Calculadora que recebe peso e altura, calcula o IMC e apresenta a classificação correspondente.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="card-links"><a class="link primary" href="projects/imcjavascript/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/imcjavascript" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="functional" data-kind="apps">
+          <div class="card-top"><span class="status functional">Funcional · demonstração</span><span class="number">06</span></div>
+          <h3>Formulário de Cadastro Angular</h3><p>Aplicação com formulário de cadastro e tela de relatório dos dados preenchidos. Build estático preparado para Pages.</p><div class="tags"><span>Angular</span><span>TypeScript</span></div>
+          <div class="card-links"><a class="link primary" href="projects/formulario-cadastro-angular/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/formulario-cadastro-angular" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="interface" data-kind="websites">
+          <div class="card-top"><span class="status interface">Site / interface</span><span class="number">07</span></div>
+          <h3>TechMind Informática</h3><p>Website institucional com apresentação de serviços, seções de conteúdo e contatos.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="card-links"><a class="link primary" href="projects/TechMind-website/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/TechMind-website" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="interface" data-kind="websites">
+          <div class="card-top"><span class="status interface">Site / interface</span><span class="number">08</span></div>
+          <h3>Vortx — Website de carros</h3><p>Demonstração de site responsivo para veículos, com seções de apresentação e catálogo visual.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="card-links"><a class="link primary" href="projects/responsive-car-website/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/responsive-car-website" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="websites">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">09</span></div>
+          <h3>Bootstrap — Mobili</h3><p>Exercício de construção de página institucional utilizando componentes do Bootstrap.</p><div class="tags"><span>HTML</span><span>Bootstrap</span><span>jQuery</span></div>
+          <div class="card-links"><a class="link primary" href="projects/Bootstrap/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/Bootstrap" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="websites">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">10</span></div>
+          <h3>Estudos de CSS</h3><p>Exercícios e experimentos de estilização feitos durante os estudos de CSS.</p><div class="tags"><span>HTML</span><span>CSS</span></div>
+          <div class="card-links"><a class="link primary" href="projects/Estudos-CSS/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/Ola-Mundo/estudoscss" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="websites">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">11</span></div>
+          <h3>Projeto Site</h3><p>Exercício de criação de site para praticar estruturação e estilização de páginas.</p><div class="tags"><span>HTML</span><span>CSS</span></div>
+          <div class="card-links"><a class="link primary" href="projects/Projeto-Site/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/Ola-Mundo/projetosite" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="websites">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">12</span></div>
+          <h3>Projeto Parallax</h3><p>Experimento de página com efeito parallax e imagens de fundo.</p><div class="tags"><span>HTML</span><span>CSS</span></div>
+          <div class="card-links"><a class="link primary" href="projects/Projeto-Parallax/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/Ola-Mundo/projetoparallax" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="websites">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">13</span></div>
+          <h3>ProjetoModel</h3><p>Projeto de website em formato de portfólio fotográfico, com páginas de ensaios e galerias.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/ProjetoModel" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="learning">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">14</span></div>
+          <h3>Formulário de Cadastro</h3><p>Exercício de formulário com campos pessoais, contato e cadastro. O envio ainda depende de uma página/serviço não incluído.</p><div class="tags"><span>HTML</span><span>CSS</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/Formulario" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="learning">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">15</span></div>
+          <h3>JavaScript — Exercícios</h3><p>Pasta de estudos com pequenos experimentos, incluindo contagem regressiva e efeito de confetes.</p><div class="tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+          <div class="card-links"><a class="link primary" href="projects/JavaScript/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/JavaScript" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="learning">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">16</span></div>
+          <h3>Ola-Mundo — Primeiros passos</h3><p>Coleção inicial de exercícios e páginas desenvolvidas durante o aprendizado de desenvolvimento web.</p><div class="tags"><span>HTML</span><span>CSS</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/Ola-Mundo" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="learning">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">17</span></div>
+          <h3>Templates HTML</h3><p>Coleção de temas e modelos de interface para estudo de layouts frontend e backend.</p><div class="tags"><span>HTML</span><span>CSS</span><span>Templates</span></div>
+          <div class="card-links"><a class="link primary" href="projects/Templates-HTML/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/Templates-HTML" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="learning">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">18</span></div>
+          <h3>SocialMedia</h3><p>Projeto de interface para redes sociais e conteúdo digital. Ainda requer revisão de recursos e páginas internas.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/SocialMedia" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="learning">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">19</span></div>
+          <h3>My Blog</h3><p>Estrutura inicial de aplicação React baseada no Create React App, útil como base de estudo.</p><div class="tags"><span>React</span><span>JavaScript</span></div>
+          <div class="card-links"><a class="link primary" href="projects/my-blog/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/my-blog" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="learning">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">20</span></div>
+          <h3>Best Links</h3><p>Arquivo de referências, ferramentas, materiais e links úteis para quem estuda desenvolvimento.</p><div class="tags"><span>Documentação</span><span>Referências</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/Best-links" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="archive" data-kind="archive">
+          <div class="card-top"><span class="status archive">Arquivo / reservado</span><span class="number">21</span></div>
+          <h3>MiniProjects</h3><p>Pasta de arquivo que preserva cópias de pequenos projetos. Os projetos principais estão listados separadamente para evitar duplicidade.</p><div class="tags"><span>Arquivo</span><span>Projetos diversos</span></div>
+          <div class="card-links"><a class="link primary" href="projects/MiniProjects/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/MiniProjects" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="development" data-kind="apps">
+          <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">22</span></div>
+          <h3>Netflix Clone</h3><p>Protótipo de interface em Next.js. A versão atual é inicial e ainda não implementa as funcionalidades de uma plataforma de streaming.</p><div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span></div>
+          <div class="card-links"><a class="link primary" href="projects/netflix-clone/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/netflix-clone" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="development" data-kind="apps">
+          <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">23</span></div>
+          <h3>Controle de Produção</h3><p>Aplicação para visualizar máquinas e gerenciar pedidos de produção, integrada ao Firebase. Requer validação das regras e do ambiente de dados.</p><div class="tags"><span>JavaScript</span><span>Firebase</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/prod" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="development" data-kind="apps">
+          <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">24</span></div>
+          <h3>Lista de Compras em Tempo Real</h3><p>Aplicação de lista de compras conectada ao Firebase Realtime Database. Depende da configuração e das regras do banco.</p><div class="tags"><span>JavaScript</span><span>Firebase</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/grocery-shopping-list-app" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="development" data-kind="apps">
+          <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">25</span></div>
+          <h3>Blouse Color Changer</h3><p>Frontend React para personalização de cores de peças, com backend Python separado para integração.</p><div class="tags"><span>React</span><span>Vite</span><span>Python</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/blouse-color-changer" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="development" data-kind="apps">
+          <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">26</span></div>
+          <h3>VercelCommerce</h3><p>Estrutura de comércio eletrônico baseada em Next.js e monorepo. Precisa de configuração de serviços para execução completa.</p><div class="tags"><span>Next.js</span><span>Commerce</span><span>pnpm</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/VercelCommerce" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="development" data-kind="apps">
+          <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">27</span></div>
+          <h3>Laravel Template</h3><p>Projeto-base com estrutura Laravel e recursos PHP. Requer ambiente de servidor para executar.</p><div class="tags"><span>Laravel</span><span>PHP</span><span>Composer</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/laravelTemplate" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="development" data-kind="apps">
+          <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">28</span></div>
+          <h3>Mobile App</h3><p>Projeto organizado em frontend e servidor, ainda dependente de configuração e execução dos serviços.</p><div class="tags"><span>Aplicativo</span><span>Frontend</span><span>Backend</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/mobile-app" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="development" data-kind="apps">
+          <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">29</span></div>
+          <h3>MERN Frontend</h3><p>Aplicativo baseado em React Native e Expo, com telas e componentes de navegação.</p><div class="tags"><span>React Native</span><span>Expo</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/mern_frontend" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="learning">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">30</span></div>
+          <h3>MERN Fullstack</h3><p>Pasta preservada no agrupador; a versão atual não apresenta uma aplicação completa identificável.</p><div class="tags"><span>Full-stack</span><span>Em revisão</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/mern-fullstack" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="learning">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">31</span></div>
+          <h3>React Native App</h3><p>Referência de projeto React Native cuja estrutura de código ainda precisa ser recuperada ou completada.</p><div class="tags"><span>React Native</span><span>Em revisão</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/react-native-app" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="games">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">32</span></div>
+          <h3>Delivery Driver</h3><p>Projeto de jogo desenvolvido em Unity, preservado também no repositório agregador Unity-Games.</p><div class="tags"><span>Unity</span><span>C#</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Unity-Games" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="study" data-kind="games">
+          <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">33</span></div>
+          <h3>Project1 — Unity</h3><p>Projeto Unity preservado no repositório agregador de jogos.</p><div class="tags"><span>Unity</span><span>C#</span></div>
+          <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Unity-Games" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-status="archive" data-kind="archive">
+          <div class="card-top"><span class="status archive">Arquivo / reservado</span><span class="number">34</span></div>
+          <h3>Projeto reservado</h3><p>Um projeto foi mantido fora da demonstração pública por conter informações pessoais que precisam de autorização e revisão.</p><div class="tags"><span>Acesso restrito</span></div>
+          <div class="card-links"></div>
+        </article>
+              </div>
+              <p id="empty" hidden style="color:var(--muted);padding:30px 0">Nenhum projeto encontrado com esse filtro.</p>
+              <aside class="note"><strong>Sobre a classificação:</strong> “Funcional” identifica projetos com funcionalidades implementadas e build disponível; “Site / interface” reúne demonstrações visuais; “Estudo” identifica exercícios e referências; “Em desenvolvimento” indica dependências ou integrações pendentes. Um projeto reservado foi mantido fora da demonstração pública por conter dados pessoais.</aside>
+            </main>
+            <footer class="wrap"><span>© 2026 Wellyngton Molinari · Portfólio de desenvolvimento</span><a href="https://github.com/WellyngtonMolinari/Web-Development" target="_blank" rel="noopener">Repositório de projetos ↗</a></footer>
+            <script>
+              const filters=[...document.querySelectorAll('.filter')],cards=[...document.querySelectorAll('.project-card')],search=document.getElementById('search'),empty=document.getElementById('empty');let active='all';
+              function apply(){const q=search.value.toLowerCase().trim();let visible=0;cards.forEach(card=>{const ok=(active==='all'||card.dataset.status===active)&&card.textContent.toLowerCase().includes(q);card.hidden=!ok;if(ok)visible++;});empty.hidden=visible!==0;}
+              filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));btn.classList.add('active');active=btn.dataset.filter;apply();}));search.addEventListener('input',apply);
+            </script>
+          </body></html>
           HTML
-
-          for project in site/projects/*/; do
-            [ -d "$project" ] || continue
-            name=$(basename "$project")
-            printf '      <a href="projects/%s/">%s</a>\n' "$name" "$name" >> site/index.html
-          done
-
-          cat >> site/index.html <<'HTML'
-            </div>
-          </body>
-          </html>
-          HTML
-
           touch site/.nojekyll
+
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
