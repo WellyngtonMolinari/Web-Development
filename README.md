@@ -1,50 +1,33 @@
-# Desenvolvimento Web
+# Web Development
 
-Projetos de desenvolvimento web, interfaces, aplicações frontend e experiências full-stack.
+Repositório que reúne projetos de desenvolvimento web, aplicações frontend, experimentos e projetos full-stack.
 
-Este repositório reúne **31 projetos**, preservados em pastas individuais dentro de `projects/`.
+## Portfólio público
 
-**[Consultar catálogo técnico e situação das demonstrações](./CATALOGO.md)** — inventário preliminar dos 31 projetos, com classificação de hospedagem e próximas verificações.
+**[Acessar o portfólio](https://wellyngtonmolinari.github.io/Web-Development/)**
 
-## Projetos
+A página apresenta os projetos por estágio, com filtros e busca:
+- **Funcionais:** aplicações com funcionalidades implementadas e demonstrações publicadas.
+- **Sites e interfaces:** projetos de apresentação visual e layouts.
+- **Estudos:** exercícios, práticas, templates e experimentos.
+- **Em desenvolvimento:** projetos que ainda dependem de integrações, backend ou configuração.
+- **Arquivo:** cópias históricas e projetos reservados.
 
-- [Ola-Mundo](./projects/Ola-Mundo/)
-- [JavaScript](./projects/JavaScript/)
-- [Bootstrap](./projects/Bootstrap/)
-- [ProjetoModel](./projects/ProjetoModel/)
-- [responsive-car-website](./projects/responsive-car-website/)
-- [netflix-clone](./projects/netflix-clone/)
-- [Tic-tac-toe — jogo funcional](./projects/Tic-tac-toe/index.html)
-- [mobile-app](./projects/mobile-app/)
-- [react-todo-list](./projects/react-todo-list/)
-- [Best-links](./projects/Best-links/)
-- [grocery-shopping-list-app](./projects/grocery-shopping-list-app/)
-- [memento](./projects/memento/)
-- [react-tic-tac-toe](./projects/react-tic-tac-toe/)
-- [mern-fullstack](./projects/mern-fullstack/)
-- [react-native-app](./projects/react-native-app/)
-- [mern_frontend](./projects/mern_frontend/)
-- [TechMind-website](./projects/TechMind-website/)
-- [MiniProjects](./projects/MiniProjects/)
-- [my-blog](./projects/my-blog/)
-- [Templates-HTML](./projects/Templates-HTML/)
-- [laravelTemplate](./projects/laravelTemplate/)
-- [Formulario](./projects/Formulario/)
-- [prod](./projects/prod/)
-- [SocialMedia](./projects/SocialMedia/)
-- [formulario-cadastro-angular](./projects/formulario-cadastro-angular/)
-- [imcjavascript](./projects/imcjavascript/)
-- [blouse-color-changer](./projects/blouse-color-changer/)
-- [VercelCommerce](./projects/VercelCommerce/)
-- [Project1](./projects/Project1/)
-- [Delivery-Driver](./projects/Delivery-Driver/)
-- [thaisrafaelli](./projects/thaisrafaelli/)
+O portfólio reúne 31 pastas de projetos preservadas no repositório e também destaca três demonstrações internas originadas da pasta `Ola-Mundo`.
 
-## Organização
+## Estrutura
 
-- Cada projeto permanece em sua própria pasta.
-- Os repositórios de origem foram mantidos como referência e arquivados após a migração e verificação.
-- O histórico Git foi importado com `git subtree`.
-- Este repositório agrupador está privado; sua visibilidade pode ser revista separadamente antes de qualquer divulgação pública.
+- `projects/` — projetos originais, mantidos em pastas individuais.
+- `CATALOGO.md` — inventário técnico e critérios de classificação.
+- `.github/workflows/publish-pages.yml` — build e publicação automática do portfólio e das demonstrações.
 
-[Voltar ao perfil principal](https://github.com/WellyngtonMolinari)
+## Repositórios relacionados
+
+- [Perfil GitHub](https://github.com/WellyngtonMolinari)
+- [Unity-Games](https://github.com/WellyngtonMolinari/Unity-Games) — projetos Unity consolidados.
+
+## Observações
+
+- Nem todo projeto é uma aplicação concluída: o estágio está indicado no portfólio.
+- Projetos que dependem de PHP, Python, Node.js, Firebase ou outros serviços podem precisar de hospedagem e configuração próprias.
+- Um projeto com dados pessoais foi mantido fora da demonstração pública até que haja revisão e autorização adequadas.
