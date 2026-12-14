@@ -64,8 +64,23 @@ jobs:
 
           npm ci --prefix projects/react-tic-tac-toe
           CI=false npm run build --prefix projects/react-tic-tac-toe
+          rm -rf site/projects/react-tic-tac-toe
           mkdir -p site/projects/react-tic-tac-toe
           cp -a projects/react-tic-tac-toe/build/. site/projects/react-tic-tac-toe/
+
+          # Build do jogo Memento (React) para publicação estática.
+          npm ci --prefix projects/memento
+          npm run build --prefix projects/memento
+          rm -rf site/projects/memento
+          mkdir -p site/projects/memento
+          cp -a projects/memento/build/. site/projects/memento/
+
+          # Build do formulário Angular em modo estático, sem servidor SSR.
+          npm ci --prefix projects/formulario-cadastro-angular
+          npm run build --prefix projects/formulario-cadastro-angular -- --configuration development --output-mode=static
+          rm -rf site/projects/formulario-cadastro-angular
+          mkdir -p site/projects/formulario-cadastro-angular
+          cp -a projects/formulario-cadastro-angular/dist/formulario-cadastro/browser/. site/projects/formulario-cadastro-angular/
 
           # Criar uma página de entrada para projetos que são código-fonte ou não têm index.html na raiz.
           # Isso evita links quebrados e mantém todos os projetos acessíveis pela vitrine.
