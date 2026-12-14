@@ -36,6 +36,11 @@ jobs:
             cp -a "projects/$project" site/projects/
           done
 
+          npm ci --prefix projects/react-todo-list
+          npm run build --prefix projects/react-todo-list
+          mkdir -p site/projects/react-todo-list
+          cp -a projects/react-todo-list/dist/. site/projects/react-todo-list/
+
           touch site/.nojekyll
 
           cat > site/index.html <<'HTML'
@@ -63,6 +68,7 @@ jobs:
               <a href="projects/imcjavascript/">IMC JavaScript</a>
               <a href="projects/prod/">Prod</a>
               <a href="projects/responsive-car-website/">Responsive Car Website</a>
+              <a href="projects/react-todo-list/">React Todo List</a>
             </div>
           </body>
           </html>
