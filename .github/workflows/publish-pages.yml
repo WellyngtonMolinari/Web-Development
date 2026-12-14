@@ -100,19 +100,6 @@ jobs:
           mkdir -p site/projects/netflix-clone
           cp -a projects/netflix-clone/out/. site/projects/netflix-clone/
 
-          # Criar uma página de entrada para projetos que são código-fonte ou não têm index.html na raiz.
-          # Isso evita links quebrados e mantém todos os projetos acessíveis pela vitrine.
-          mkdir -p site/projects/thaisrafaelli
-          cat > site/projects/thaisrafaelli/index.html <<'HTML'
-          <!DOCTYPE html>
-          <html lang="pt-BR"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-          <title>Projeto Thais Rafaelli</title>
-          <body style="font-family:Arial,sans-serif;max-width:760px;margin:60px auto;padding:24px;line-height:1.6">
-            <h1>Projeto Thais Rafaelli</h1>
-            <p>Este projeto está catalogado, mas sua demonstração pública está temporariamente indisponível enquanto revisamos informações pessoais e dados de contato.</p>
-          </body></html>
-          HTML
-
           for project in site/projects/*/; do
             [ -d "$project" ] || continue
             name=$(basename "$project")
