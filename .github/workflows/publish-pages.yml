@@ -25,6 +25,9 @@ jobs:
         run: |
           mkdir -p site/projects
 
+          cp -a "projects/Bootstrap/Projeto Web" site/projects/Bootstrap
+          sed -i 's|http://code.jquery.com|https://code.jquery.com|g' site/projects/Bootstrap/index.html
+
           for project in \
             Formulario \
             TechMind-website \
@@ -69,6 +72,7 @@ jobs:
               <a href="projects/prod/">Prod</a>
               <a href="projects/responsive-car-website/">Responsive Car Website</a>
               <a href="projects/react-todo-list/">React Todo List</a>
+              <a href="projects/Bootstrap/">Bootstrap - Mobili</a>
             </div>
           </body>
           </html>
