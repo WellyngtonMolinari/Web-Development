@@ -149,9 +149,9 @@ jobs:
                   <div class="hero-actions"><a class="button primary" href="#projetos">Explorar projetos ↓</a><a class="button" href="https://github.com/WellyngtonMolinari" target="_blank" rel="noopener">Ver perfil no GitHub ↗</a></div>
                 </section>
                 <section class="stats" aria-label="Resumo do portfólio">
-                  <div class="stat"><strong>41</strong><span>projetos catalogados</span></div>
+                  <div class="stat"><strong>42</strong><span>projetos catalogados</span></div>
                   <div class="stat"><strong>8</strong><span>projetos funcionais</span></div>
-                  <div class="stat"><strong>12</strong><span>em desenvolvimento</span></div>
+                  <div class="stat"><strong>13</strong><span>em desenvolvimento</span></div>
                   <div class="stat"><strong>17</strong><span>estudos e exercícios</span></div>
                 </section>
               </header>
@@ -166,11 +166,11 @@ jobs:
               <main class="wrap" id="projetos">
                 <div class="section-head"><div><div class="eyebrow">Seleção de trabalhos</div><h2>Todos os projetos</h2><p>Explore o catálogo completo e filtre pelo estágio ou pesquise por nome, tecnologia ou descrição.</p></div></div>
                 <div class="toolbar" role="group" aria-label="Filtrar projetos">
-                  <button class="filter active" data-filter="all">Todos (41)</button>
+                  <button class="filter active" data-filter="all">Todos (42)</button>
                   <button class="filter" data-filter="functional">Funcionais (8)</button>
                   <button class="filter" data-filter="interface">Sites e interfaces (2)</button>
                   <button class="filter" data-filter="study">Estudos (17)</button>
-                  <button class="filter" data-filter="development">Em desenvolvimento (12)</button>
+                  <button class="filter" data-filter="development">Em desenvolvimento (13)</button>
                   <button class="filter" data-filter="archive">Arquivo (2)</button>
                   <input id="search" class="search" type="search" placeholder="Buscar projeto ou tecnologia..." aria-label="Buscar projetos">
                 </div>
@@ -378,6 +378,11 @@ jobs:
           <article class="project-card" data-status="study" data-kind="tools">
             <div class="card-top"><span class="status study">Protótipo / estudo · código privado</span><span class="number">41</span></div>
             <h3>GitHub Language Tracker</h3><p>Aplicação Flask que consulta a API do GitHub, agrega as linguagens dos repositórios e apresenta os resultados em gráfico. Ainda precisa de configuração segura de credenciais.</p><div class="tags"><span>Python</span><span>Flask</span><span>GitHub API</span><span>Chart.js</span></div>
+            <div class="card-links"><span class="link">Código mantido em repositório privado</span></div>
+          </article>
+          <article class="project-card" data-status="development" data-kind="automation">
+            <div class="card-top"><span class="status development">Protótipo · código privado</span><span class="number">42</span></div>
+            <h3>Agent Shopee</h3><p>API FastAPI para pipeline ETL, indicadores de produtos, recomendações de oportunidades, plano semanal e relatório mensal em PDF. A versão documentada ainda utiliza dados simulados em parte do fluxo.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>ETL</span><span>SQL</span><span>PDF</span></div>
             <div class="card-links"><span class="link">Código mantido em repositório privado</span></div>
           </article>
                 </div>
