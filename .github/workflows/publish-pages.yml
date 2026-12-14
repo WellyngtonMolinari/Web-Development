@@ -49,6 +49,11 @@ jobs:
           mkdir -p site/projects/react-todo-list
           cp -a projects/react-todo-list/dist/. site/projects/react-todo-list/
 
+          npm ci --prefix projects/react-tic-tac-toe
+          CI=false npm run build --prefix projects/react-tic-tac-toe
+          mkdir -p site/projects/react-tic-tac-toe
+          cp -a projects/react-tic-tac-toe/build/. site/projects/react-tic-tac-toe/
+
           touch site/.nojekyll
 
           cat > site/index.html <<'HTML'
@@ -81,6 +86,7 @@ jobs:
               <a href="projects/Estudos-CSS/">Estudos de CSS</a>
               <a href="projects/Projeto-Site/">Primeiro site</a>
               <a href="projects/Projeto-Parallax/">Projeto Parallax</a>
+              <a href="projects/react-tic-tac-toe/">React Tic-Tac-Toe</a>
             </div>
           </body>
           </html>
