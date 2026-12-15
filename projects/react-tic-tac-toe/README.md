@@ -1,7 +1,18 @@
-Simple tic-tac-toe game, made following React official doccumentation. 
+# React Tic-Tac-Toe
 
-Hosted on Github pages through VSCode terminal. Learn more at: https://create-react-app.dev/docs/deployment/#github-pages
+A two-player tic-tac-toe game built with React, following the official React tutorial.
 
-Commands:<br>
-npm install --save gh-pages<br>
-npm run deploy
+## Features
+
+- Alternating X and O turns
+- Winner detection
+- Move history and the ability to revisit earlier moves
+
+## Run locally
+
+```bash
+npm install
+npm start
+```
+
+The project can also be built for static hosting with `npm run build`.
