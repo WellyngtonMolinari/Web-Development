@@ -1,7 +1,5 @@
-Work in progress
+# React Native App — Referência arquivada
 
-![image](https://user-images.githubusercontent.com/88794503/233211571-03f34d83-5c78-4e59-9f7c-6d176d99bff9.png)
+Esta pasta contém apenas este README de referência. O código-fonte do aplicativo não está presente no repositório.
 
-npm i react-native-snap-carousel<br>
-npm install --save core-js@^3<br>
-npm install deprecated-react-native-prop-types<br>
+A anotação original indicava que o projeto estava em andamento e mencionava dependências antigas, mas não há arquivos de aplicação para instalar, executar ou validar. Mantido como registro histórico, não como projeto mobile demonstrável.
