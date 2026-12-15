@@ -325,9 +325,9 @@ jobs:
             <h3>MiniProjects</h3><p>Pasta de arquivo que preserva cópias de pequenos projetos. Os projetos principais estão listados separadamente para evitar duplicidade.</p><div class="tags"><span>Arquivo</span><span>Projetos diversos</span></div>
             <div class="card-links"><a class="link primary" href="projects/MiniProjects/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/MiniProjects" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
-          <article class="project-card" data-status="development" data-kind="apps">
-            <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">22</span></div>
-            <h3>Netflix Clone</h3><p>Protótipo de interface em Next.js. A versão atual é inicial e ainda não implementa as funcionalidades de uma plataforma de streaming.</p><div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span></div>
+          <article class="project-card" data-status="study" data-kind="learning">
+            <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">22</span></div>
+            <h3>Netflix Clone</h3><p>Exercício inicial em Next.js; a implementação atual contém apenas um título, sem catálogo ou recursos de streaming.</p><div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span></div>
             <div class="card-links"><a class="link primary" href="projects/netflix-clone/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/netflix-clone" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
           <article class="project-card" data-status="development" data-kind="apps">
