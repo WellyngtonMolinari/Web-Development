@@ -31,9 +31,10 @@ Este repositório preserva 29 pastas de projetos. O portfólio também apresenta
 |---|---|
 | [TechMind Informática](./projects/TechMind-website/) | Website institucional e apresentação de serviços. |
 
-## Estudos e exercícios — 18
+## Estudos e exercícios — 19
 
 - [Vortx — Website de carros](./projects/responsive-car-website/) — estudo de interface; ainda contém textos e dados demonstrativos.
+- [Netflix Clone](./projects/netflix-clone/) — exercício inicial de Next.js; a página atual contém apenas um título.
 - [Bootstrap — Mobili](./projects/Bootstrap/)
 - [Estudos de CSS](./projects/Ola-Mundo/estudoscss)
 - [Projeto Site](./projects/Ola-Mundo/projetosite)
@@ -51,11 +52,10 @@ Este repositório preserva 29 pastas de projetos. O portfólio também apresenta
 - **GitHub Language Tracker** *(código privado)* — protótipo Flask para consultar linguagens dos repositórios via API do GitHub; requer configuração segura de credenciais.
 - **Snow-Boarder** *(código privado)* — jogo Unity com [demonstração jogável pública](https://simmer.io/@Wellyngton/snowboarder).
 
-## Em desenvolvimento — 13
+## Em desenvolvimento — 12
 
 | Projeto | Dependência ou próxima etapa |
 |---|---|
-| [Netflix Clone](./projects/netflix-clone/) | Evoluir o protótipo de interface para além da página inicial. |
 | [Controle de Produção](./projects/prod/) | Validar Firebase, regras de acesso e fluxo de dados. |
 | [Lista de Compras](./projects/grocery-shopping-list-app/) | Validar Firebase Realtime Database e regras de acesso. |
 | [Blouse Color Changer](./projects/blouse-color-changer/) | Hospedar e integrar o backend Python. |
