@@ -152,7 +152,7 @@ jobs:
                   <div class="stat"><strong>41</strong><span>projetos catalogados</span></div>
                   <div class="stat"><strong>8</strong><span>projetos funcionais</span></div>
                   <div class="stat"><strong>13</strong><span>em desenvolvimento</span></div>
-                  <div class="stat"><strong>18</strong><span>estudos e exercícios</span></div>
+                  <div class="stat"><strong>16</strong><span>estudos e exercícios</span></div>
                 </section>
               </header>
               <section class="wrap featured" aria-label="Projetos recentes">
@@ -169,7 +169,7 @@ jobs:
                   <button class="filter active" data-filter="all">Todos (41)</button>
                   <button class="filter" data-filter="functional">Funcionais (8)</button>
                   <button class="filter" data-filter="interface">Sites e interfaces (2)</button>
-                  <button class="filter" data-filter="study">Estudos (18)</button>
+                  <button class="filter" data-filter="study">Estudos (16)</button>
                   <button class="filter" data-filter="development">Em desenvolvimento (13)</button>
                   <button class="filter" data-filter="archive">Arquivo (2)</button>
                   <input id="search" class="search" type="search" placeholder="Buscar projeto ou tecnologia..." aria-label="Buscar projetos">
