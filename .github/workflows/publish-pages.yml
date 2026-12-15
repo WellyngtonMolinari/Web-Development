@@ -152,7 +152,7 @@ jobs:
                   <div class="stat"><strong>41</strong><span>projetos catalogados</span></div>
                   <div class="stat"><strong>8</strong><span>projetos funcionais</span></div>
                   <div class="stat"><strong>13</strong><span>em desenvolvimento</span></div>
-                  <div class="stat"><strong>16</strong><span>estudos e exercícios</span></div>
+                  <div class="stat"><strong>17</strong><span>estudos e exercícios</span></div>
                 </section>
               </header>
               <section class="wrap featured" aria-label="Projetos recentes">
@@ -168,8 +168,8 @@ jobs:
                 <div class="toolbar" role="group" aria-label="Filtrar projetos">
                   <button class="filter active" data-filter="all">Todos (41)</button>
                   <button class="filter" data-filter="functional">Funcionais (8)</button>
-                  <button class="filter" data-filter="interface">Sites e interfaces (2)</button>
-                  <button class="filter" data-filter="study">Estudos (16)</button>
+                  <button class="filter" data-filter="interface">Sites e interfaces (1)</button>
+                  <button class="filter" data-filter="study">Estudos (17)</button>
                   <button class="filter" data-filter="development">Em desenvolvimento (13)</button>
                   <button class="filter" data-filter="archive">Arquivo (2)</button>
                   <input id="search" class="search" type="search" placeholder="Buscar projeto ou tecnologia..." aria-label="Buscar projetos">
@@ -255,9 +255,9 @@ jobs:
             <h3>TechMind Informática</h3><p>Website institucional com apresentação de serviços, seções de conteúdo e contatos.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
             <div class="card-links"><a class="link primary" href="projects/TechMind-website/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/TechMind-website" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
-          <article class="project-card" data-status="interface" data-kind="websites">
-            <div class="card-top"><span class="status interface">Site / interface</span><span class="number">08</span></div>
-            <h3>Vortx — Website de carros</h3><p>Demonstração de site responsivo para veículos, com seções de apresentação e catálogo visual.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <article class="project-card" data-status="study" data-kind="websites">
+            <div class="card-top"><span class="status study">Estudo de interface · conteúdo demonstrativo</span><span class="number">08</span></div>
+            <h3>Vortx — Website de carros</h3><p>Estudo de layout responsivo para catálogo automotivo. Ainda contém textos de preenchimento, dados ilustrativos e links sem destino; não representa uma loja funcional.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
             <div class="card-links"><a class="link primary" href="projects/responsive-car-website/">Ver demonstração ↗</a><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/responsive-car-website" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
           <article class="project-card" data-status="study" data-kind="websites">
