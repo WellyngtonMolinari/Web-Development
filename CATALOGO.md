@@ -31,7 +31,7 @@ Este repositório preserva 29 pastas de projetos. O portfólio também apresenta
 |---|---|
 | [TechMind Informática](./projects/TechMind-website/) | Website institucional e apresentação de serviços. |
 
-## Estudos e exercícios — 17
+## Estudos e exercícios — 18
 
 - [Vortx — Website de carros](./projects/responsive-car-website/) — estudo de interface; ainda contém textos e dados demonstrativos.
 - [Bootstrap — Mobili](./projects/Bootstrap/)
