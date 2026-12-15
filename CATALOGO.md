@@ -25,15 +25,15 @@ Este repositório preserva 29 pastas de projetos. O portfólio também apresenta
 | **Cantina Total — Calculadora de Pedidos** *(código privado)* | Seleção de produtos e quantidades, cálculo do total e do troco dentro de um limite. |
 | **KAG Brasil Ranking** *(código privado)* | Ranking com atualização em tempo real, estatísticas de kills/deaths e KDR. [Demonstração pública](https://wellyngtonmolinari.github.io/KAGBrasilRanking/). |
 
-## Sites e interfaces — 2
+## Sites e interfaces — 1
 
 | Projeto | O que demonstra |
 |---|---|
 | [TechMind Informática](./projects/TechMind-website/) | Website institucional e apresentação de serviços. |
-| [Vortx — Website de carros](./projects/responsive-car-website/) | Interface responsiva para apresentação de veículos. |
 
-## Estudos e exercícios — 16
+## Estudos e exercícios — 17
 
+- [Vortx — Website de carros](./projects/responsive-car-website/) — estudo de interface; ainda contém textos e dados demonstrativos.
 - [Bootstrap — Mobili](./projects/Bootstrap/)
 - [Estudos de CSS](./projects/Ola-Mundo/estudoscss)
 - [Projeto Site](./projects/Ola-Mundo/projetosite)
