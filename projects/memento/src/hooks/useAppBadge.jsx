@@ -4,9 +4,11 @@ const useAppBadge = () => {
   const [counter, setCounter] = useState(1);
 
   const setBadge = () => {
-    setCounter(counter + 1);
+    const nextCounter = counter + 1;
+    setCounter(nextCounter);
+
     if (navigator.setAppBadge) {
-      navigator.setAppBadge(counter);
+      navigator.setAppBadge(nextCounter);
     } else if (navigator.setClientBadge) {
       navigator.setClientBadge();
     }
@@ -14,6 +16,7 @@ const useAppBadge = () => {
 
   const clearBadge = () => {
     setCounter(1);
+
     if (navigator.clearAppBadge) {
       navigator.clearAppBadge();
     } else if (navigator.clearClientBadge) {
