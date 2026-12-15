@@ -52,7 +52,7 @@ Este repositório preserva 29 pastas de projetos. O portfólio também apresenta
 - **GitHub Language Tracker** *(código privado)* — protótipo Flask para consultar linguagens dos repositórios via API do GitHub; requer configuração segura de credenciais.
 - **Snow-Boarder** *(código privado)* — jogo Unity com [demonstração jogável pública](https://simmer.io/@Wellyngton/snowboarder).
 
-## Em desenvolvimento — 12
+## Em desenvolvimento — 11
 
 | Projeto | Dependência ou próxima etapa |
 |---|---|
@@ -61,17 +61,17 @@ Este repositório preserva 29 pastas de projetos. O portfólio também apresenta
 | [Blouse Color Changer](./projects/blouse-color-changer/) | Hospedar e integrar o backend Python. |
 | [VercelCommerce](./projects/VercelCommerce/) | Configurar e validar serviços para o monorepo de comércio. |
 | [Laravel Template](./projects/laravelTemplate/) | Hospedagem PHP e configuração do ambiente Laravel. |
-| [Mobile App](./projects/mobile-app/) | Configurar e validar frontend e servidor. |
-| [MERN Frontend](./projects/mern_frontend/) | Executar e validar o aplicativo Expo/React Native. |
+| [MERN Frontend](./projects/mern_frontend/) | Protótipo Expo com catálogo fictício; tela de detalhes e carrinho ainda incompletos. |
 | **Anotador de Perguntas** *(código privado)* | Aplicação para grupo de estudos com autenticação Google, perguntas por categoria, comentários e Firebase. |
 | **Audio to SRT** *(código privado)* | Ferramenta Python com Whisper para transcrição de áudio e geração de legendas SRT. |
 | **Fullstack POS** *(código privado)* | Sistema Laravel com módulos de produtos, clientes, fornecedores, equipe, despesas e ponto de venda; requer revisão e testes. |
 | **Painel de Pedidos** *(código privado)* | Painel operacional com Firebase e dashboard; integração de notificações ainda depende de serviço local. |
 | **Agent Shopee** *(código privado)* | API FastAPI com ETL, KPIs, recomendações, plano semanal e relatórios; parte do fluxo documentado usa dados simulados. |
 
-## Arquivo e reservado — 2
+## Arquivo e reservado — 3
 
 - [MiniProjects](./projects/MiniProjects/) — cópias históricas; os projetos principais aparecem individualmente na vitrine.
+- [Mobile App](./projects/mobile-app/) — estrutura vazia com diretórios de frontend e servidor, sem implementação.
 - Projeto reservado — fora da demonstração pública por conter informações pessoais.
 
 ## Limites da publicação
