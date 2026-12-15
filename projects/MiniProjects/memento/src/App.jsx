@@ -14,7 +14,7 @@ function App() {
 
   // Handle card selection
   const handleClick = (card) => {
-    if (!disabled) {
+    if (!disabled && !card.matched && card !== pickOne && !pickTwo) {
       pickOne ? setPickTwo(card) : setPickOne(card);
     }
   };
@@ -94,7 +94,7 @@ function App() {
 
           return (
             <Card
-              key={image.id}
+              key={card.id}
               card={card}
               image={image}
               onClick={() => handleClick(card)}
