@@ -355,24 +355,24 @@ jobs:
             <h3>Laravel Template</h3><p>Projeto-base com estrutura Laravel e recursos PHP. Requer ambiente de servidor para executar.</p><div class="tags"><span>Laravel</span><span>PHP</span><span>Composer</span></div>
             <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/laravelTemplate" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
-          <article class="project-card" data-status="development" data-kind="apps">
-            <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">28</span></div>
-            <h3>Mobile App</h3><p>Projeto organizado em frontend e servidor, ainda dependente de configuração e execução dos serviços.</p><div class="tags"><span>Aplicativo</span><span>Frontend</span><span>Backend</span></div>
+          <article class="project-card" data-status="archive" data-kind="archive">
+            <div class="card-top"><span class="status archive">Arquivo / reservado</span><span class="number">28</span></div>
+            <h3>Mobile App</h3><p>Estrutura vazia com pastas de frontend e servidor; ainda não há código de aplicação.</p><div class="tags"><span>Aplicativo</span><span>Frontend</span><span>Backend</span></div>
             <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/mobile-app" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
           <article class="project-card" data-status="development" data-kind="apps">
             <div class="card-top"><span class="status development">Em desenvolvimento</span><span class="number">29</span></div>
-            <h3>MERN Frontend</h3><p>Aplicativo baseado em React Native e Expo, com telas e componentes de navegação.</p><div class="tags"><span>React Native</span><span>Expo</span></div>
+            <h3>MERN Frontend</h3><p>Protótipo Expo com catálogo fictício; tela de detalhes e carrinho ainda incompletos, sem backend conectado.</p><div class="tags"><span>React Native</span><span>Expo</span></div>
             <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/mern_frontend" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
           <article class="project-card" data-status="study" data-kind="learning">
             <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">30</span></div>
-            <h3>MERN Fullstack</h3><p>Pasta preservada no agrupador; a versão atual não apresenta uma aplicação completa identificável.</p><div class="tags"><span>Full-stack</span><span>Em revisão</span></div>
+            <h3>MERN Fullstack</h3><p>Pasta contém apenas configuração Git, sem código de frontend ou backend; mantida como registro histórico.</p><div class="tags"><span>Full-stack</span><span>Em revisão</span></div>
             <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/mern-fullstack" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
           <article class="project-card" data-status="study" data-kind="learning">
             <div class="card-top"><span class="status study">Estudo / exercício</span><span class="number">31</span></div>
-            <h3>React Native App</h3><p>Referência de projeto React Native cuja estrutura de código ainda precisa ser recuperada ou completada.</p><div class="tags"><span>React Native</span><span>Em revisão</span></div>
+            <h3>React Native App</h3><p>Registro histórico com README, mas sem código-fonte do aplicativo disponível para executar ou validar.</p><div class="tags"><span>React Native</span><span>Em revisão</span></div>
             <div class="card-links"><a class="link" href="https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects/react-native-app" target="_blank" rel="noopener">Código no GitHub ↗</a></div>
           </article>
           <article class="project-card" data-status="archive" data-kind="archive">
