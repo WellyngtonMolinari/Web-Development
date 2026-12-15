@@ -22,32 +22,35 @@ document.getElementById('imcForm').addEventListener('submit', function(event) {
     let recomendacaoTexto = '';
     let classe = '';
   
-    if (imc < 18.5) {
+    const valorIMC = Number(imc);
+
+    // Faixas contínuas, sem lacunas entre os limites.
+    if (valorIMC < 18.5) {
       classificacaoTexto = 'Abaixo do peso';
-      recomendacaoTexto = 'Recomenda-se consultar um nutricionista.';
+      recomendacaoTexto = 'O resultado é uma referência geral; procure orientação profissional para interpretá-lo.';
       classe = 'warning';
-    } else if (imc >= 18.5 && imc < 24.9) {
-      classificacaoTexto = 'Peso normal';
-      recomendacaoTexto = 'Continue com uma boa alimentação e exercícios!';
+    } else if (valorIMC < 25) {
+      classificacaoTexto = 'Faixa considerada adequada';
+      recomendacaoTexto = 'O IMC é apenas um indicador e não avalia a saúde de forma isolada.';
       classe = 'success';
-    } else if (imc >= 25 && imc < 29.9) {
+    } else if (valorIMC < 30) {
       classificacaoTexto = 'Sobrepeso';
-      recomendacaoTexto = 'Considere revisar sua dieta e rotina de exercícios.';
+      recomendacaoTexto = 'Considere conversar com um profissional de saúde sobre o resultado.';
       classe = 'warning';
-    } else if (imc >= 30 && imc < 34.9) {
+    } else if (valorIMC < 35) {
       classificacaoTexto = 'Obesidade Grau I';
-      recomendacaoTexto = 'Procure orientação médica e nutricional.';
+      recomendacaoTexto = 'Converse com um profissional de saúde para uma avaliação individual.';
       classe = 'danger';
-    } else if (imc >= 35 && imc < 39.9) {
+    } else if (valorIMC < 40) {
       classificacaoTexto = 'Obesidade Grau II';
-      recomendacaoTexto = 'É importante buscar acompanhamento médico.';
+      recomendacaoTexto = 'Converse com um profissional de saúde para uma avaliação individual.';
       classe = 'danger';
     } else {
-      classificacaoTexto = 'Obesidade Grau III (Mórbida)';
-      recomendacaoTexto = 'Procure ajuda médica especializada imediatamente.';
+      classificacaoTexto = 'Obesidade Grau III';
+      recomendacaoTexto = 'Converse com um profissional de saúde para uma avaliação individual.';
       classe = 'danger';
     }
-  
+
     // Exibição do resultado
     imcValor.textContent = imc;
     classificacao.textContent = classificacaoTexto;
