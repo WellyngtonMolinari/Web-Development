@@ -1,70 +1,34 @@
 # Web Development
 
-Repositório consolidado de projetos de desenvolvimento web, interfaces, aplicações frontend, estudos e projetos full-stack.
+Repositório agrupador de projetos pequenos e médios de desenvolvimento web: sites, interfaces, aplicações frontend, estudos e experimentos full-stack.
 
-## Portfólio público
+## Portfólio central
 
-**[Acessar o portfólio](https://wellyngtonmolinari.github.io/Web-Development/)**
+**[Acessar o portfólio público](https://wellyngtonmolinari.github.io/Web-Development/)**
 
-A página apresenta os projetos por estágio e permite pesquisar e filtrar itens.
+O portfólio funciona como página inicial das seis categorias do GitHub. A partir dele, visitantes podem explorar os projetos organizados por área. A seção Web Development apresenta as demonstrações e projetos web selecionados.
 
-Os projetos são agrupados em:
+## Categorias do portfólio
 
-- **Funcionais:** aplicações com funcionalidades implementadas.
-- **Sites e interfaces:** páginas voltadas à apresentação visual e layout.
-- **Estudos e exercícios:** práticas, templates e experimentos.
-- **Em desenvolvimento:** projetos que dependem de backend, serviços externos ou configuração.
-- **Arquivo:** cópias históricas ou projetos reservados.
+- [Web Development](https://github.com/WellyngtonMolinari/Web-Development/tree/main/projects) — sites, interfaces e aplicações web.
+- [Business Systems](https://github.com/WellyngtonMolinari/Business-Systems/tree/main/projects) — sistemas comerciais e aplicações de negócio.
+- [Unity Games](https://github.com/WellyngtonMolinari/Unity-Games/tree/main/projects) — jogos e protótipos Unity.
+- [Automation Tools](https://github.com/WellyngtonMolinari/Automation-Tools/tree/main/projects) — automações, integrações e utilitários.
+- [Learning Projects](https://github.com/WellyngtonMolinari/Learning-Projects/tree/main/projects) — cursos, exercícios e experimentos.
+- [Gaming Community](https://github.com/WellyngtonMolinari/Gaming-Community/tree/main/projects) — mods, recursos e ferramentas para comunidades de jogos.
 
-## Projetos incluídos
+## Projetos web
 
-O diretório [`projects/`](./projects/) contém 29 pastas:
+O diretório [projects/](./projects/) reúne os projetos web preservados neste agrupador. O [CATALOGO.md](./CATALOGO.md) apresenta o inventário técnico, as classificações e as observações de cada item.
 
-| Projeto | Tecnologias ou conteúdo |
-|---|---|
-| [Best-links](./projects/Best-links/) | Coleção de links e recursos |
-| [Bootstrap](./projects/Bootstrap/) | HTML, CSS e Bootstrap |
-| [Formulario](./projects/Formulario/) | HTML, CSS e JavaScript |
-| [JavaScript](./projects/JavaScript/) | Exercícios e testes em JavaScript |
-| [MiniProjects](./projects/MiniProjects/) | Coleção histórica de projetos pequenos |
-| [Ola-Mundo](./projects/Ola-Mundo/) | Exercícios de HTML, CSS e JavaScript |
-| [ProjetoModel](./projects/ProjetoModel/) | HTML, CSS e JavaScript |
-| [SocialMedia](./projects/SocialMedia/) | Interface inspirada em rede social |
-| [TechMind-website](./projects/TechMind-website/) | Site institucional |
-| [Templates-HTML](./projects/Templates-HTML/) | Templates administrativos e de interface |
-| [Tic-tac-toe](./projects/Tic-tac-toe/) | Jogo da velha em JavaScript |
-| [VercelCommerce](./projects/VercelCommerce/) | Commerce monorepo baseado em Next.js |
-| [blouse-color-changer](./projects/blouse-color-changer/) | React/Vite e backend Python |
-| [formulario-cadastro-angular](./projects/formulario-cadastro-angular/) | Angular |
-| [grocery-shopping-list-app](./projects/grocery-shopping-list-app/) | Aplicação web de lista de compras |
-| [imcjavascript](./projects/imcjavascript/) | Calculadora de IMC em JavaScript |
-| [laravelTemplate](./projects/laravelTemplate/) | Template PHP/Laravel |
-| [memento](./projects/memento/) | Jogo da memória em React |
-| [mern-fullstack](./projects/mern-fullstack/) | Aplicação full-stack MERN |
-| [mern_frontend](./projects/mern_frontend/) | Frontend React Native/Expo |
-| [mobile-app](./projects/mobile-app/) | Aplicação móvel e servidor |
-| [my-blog](./projects/my-blog/) | Blog em frontend JavaScript |
-| [netflix-clone](./projects/netflix-clone/) | Interface inspirada na Netflix |
-| [prod](./projects/prod/) | Sistema de controle de produção |
-| [react-native-app](./projects/react-native-app/) | Aplicação React Native |
-| [react-tic-tac-toe](./projects/react-tic-tac-toe/) | Jogo da velha em React |
-| [react-todo-list](./projects/react-todo-list/) | Lista de tarefas em React |
-| [responsive-car-website](./projects/responsive-car-website/) | Website responsivo de carros |
-| [thaisrafaelli](./projects/thaisrafaelli/) | Website estático |
+## Publicação
 
-## Estrutura
+A página é publicada pelo GitHub Actions usando o workflow [publish-pages.yml](./.github/workflows/publish-pages.yml).
 
-- [`projects/`](./projects/) — projetos preservados em pastas individuais.
-- [`CATALOGO.md`](./CATALOGO.md) — inventário técnico e critérios de classificação.
-- [`.github/workflows/publish-pages.yml`](./.github/workflows/publish-pages.yml) — build e publicação automática do portfólio.
+- GitHub Pages hospeda conteúdo estático; não executa diretamente backends PHP, Python ou servidores Node.js.
+- Projetos que dependem de Firebase ou serviços externos exigem configuração própria.
+- A classificação de um projeto como funcional ou demonstração não significa homologação para produção.
 
-## Repositórios relacionados
+## Perfil
 
-- [Perfil GitHub](https://github.com/WellyngtonMolinari)
-- [Unity-Games](https://github.com/WellyngtonMolinari/Unity-Games)
-
-## Observações
-
-- Nem todo projeto está concluído; o estágio de cada aplicação é indicado no portfólio.
-- Projetos com PHP, Python, Node.js ou Firebase podem exigir hospedagem e configuração próprias.
-- GitHub Pages hospeda conteúdo estático e não executa backends PHP, Python ou servidores Node.js.
+[Voltar ao perfil GitHub](https://github.com/WellyngtonMolinari)
